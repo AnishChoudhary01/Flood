@@ -1,0 +1,1995 @@
+{
+  "root": "C:\\Users\\anish\\Downloads\\Flood",
+  "notebooks": [
+    {
+      "path": "notebooks\\01_eda.ipynb",
+      "size_bytes": 501204,
+      "cell_count": 20,
+      "code_cells": 12,
+      "markdown_cells": 8,
+      "execution_counted_cells": 11,
+      "execution_count_max": 11,
+      "output_count": 13,
+      "error_outputs": [],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "patches_128",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [],
+      "referenced_paths": [
+        "dataset",
+        "dataset, event_frame, write_eda",
+        "dataset(fetch_soil=False",
+        "dataset.csv",
+        "data = df.groupby([",
+        "data.plot(kind=",
+        "dataset and EDA artifacts under {OUTPUT_DIR"
+      ],
+      "output_evidence": [
+        "execute_result: file size_mb 0 Assam_2019.csv 0.70 1 Assam_2020.csv 0.58 2 Assam_2021.csv 0.58 3 Assam_2022.csv 0.59 4 Assam_2023.csv 0.59 5 Assam_Riverlevel.csv 11.02 6 Kerala_2019.csv 0.31 7 Kerala_2020.csv 0.30 8 Kerala_2021.csv 0.31 9 Kerala_2022.csv 0.31 10 kerala_2023.csv 0.31 11 Kerala_Riverlevel.csv 66.40 12 Odisha_2019.csv 0.64 13 Odisha_2020.csv 0.58 14 Odisha_2021.csv 0.58 15 Odisha_2022.csv 0.58 16 Odisha_2023.csv 0.59 17 Odisha_Riverlevel.csv 41.95 18 Uttarakhand_2023.csv 0.31 19 Uttarpradesh_2019.csv 1.70 20 Uttarpradesh_2020.csv 1.70 21 Uttarpradesh_2021.csv 1.75 22 Uttarpradesh_2022.csv 1.73 23 Uttarpradesh_2023.csv 1.71 24 Uttarpradesh_Riverlevel.csv 91.46",
+        "execute_result: state year start end 0 Kerala 2018 2018-06-01 2018-08-19 1 Kerala 2019 2019-08-01 2019-08-31 2 Kerala 2020 2020-06-01 2020-08-18 3 Kerala 2021 2021-10-11 2021-10-26 4 Kerala 2022 2022-08-01 2022-09-10 5 Assam 2019 2019-07-10 2019-08-02 6 Assam 2020 2020-06-02 2020-09-30 7 Assam 2021 2021-06-07 2021-09-02 8 Assam 2022 2022-05-18 2022-07-17 9 Assam 2023 2023-06-16 2023-08-31 10 Odisha 2019 2019-08-01 2019-09-20 11 Odisha 2020 2020-08-05 2020-09-15 12 Odisha 2021 2021-08-01 2021-09-20 13 Odisha 2022 2022-08-14 2022-09-10 14 Odisha 2023 2023-07-25 2023-09-10 15 Uttar Pradesh 2019 2019-07-25 2019-08-15 16 Uttar Pradesh 2020 2020-06-25 2020-08-15 17 Uttar Pradesh 2021 2021-08-15 2021-09-10 18 Uttar Pradesh 2022 2022-08-01 2022-09-10 19 Uttar Pradesh 2023 2023-07-05 2023-08-20",
+        "execute_result: (263159, 30)",
+        "execute_result: state district date rainfall_mm river_measure_type \\ 0 Assam BAKSA 2019-01-01 0.0 NaN 1 Assam BAKSA 2019-01-02 0.0 NaN 2 Assam BAKSA 2019-01-03 0.0 NaN 3 Assam BAKSA 2019-01-04 0.0 NaN 4 Assam BAKSA 2019-01-05 0.0 NaN river_daily_mean river_daily_max river_daily_min river_obs_count \\ 0 NaN NaN NaN NaN 1 NaN NaN NaN NaN 2 NaN NaN NaN NaN 3 NaN NaN NaN NaN 4 NaN NaN NaN NaN river_is_discharge is_flood_event event_year event_start event_end year \\ 0 0 0 <NA> NaT NaT 2019 1 0 0 <NA> NaT NaT 2019 2 0 0 <NA> NaT NaT 2019 3 0 0 <NA> NaT NaT 2019 4 0 0 <NA> NaT NaT 2019 month day_of_year rainfall_roll3_mean rainfall_roll3_sum \\ 0 1 1 0.0 0.0 1 1 2 0.0 0.0 2 1 3 0.0 0.0 3 1 4 0.0 0.0 4 1 5 0.0 0.0 rainfall_roll7_mean rainfall_roll7_sum rainfall_roll14_mean \\ 0 0.0 0.0 0.0 1 0.0 0...",
+        "execute_result: state year rows flood_event_rows districts avg_rainfall_mm \\ 0 Assam 2019 12045 792 33 6.024154 1 Assam 2020 10000 3331 33 4.576403 2 Assam 2021 10000 2390 33 4.573154 3 Assam 2022 10000 1671 36 6.948365 4 Assam 2023 10000 2127 33 5.715529 5 Kerala 2019 5110 434 14 7.800533 6 Kerala 2020 5124 1106 14 3.335615 7 Kerala 2021 5110 224 14 9.197077 8 Kerala 2022 5110 574 16 7.846464 9 Kerala 2023 5110 0 14 6.225345 10 Odisha 2019 10950 1530 30 4.334416 11 Odisha 2020 10000 1156 30 2.573584 12 Odisha 2021 10000 1401 30 4.018735 13 Odisha 2022 10000 762 41 3.890561 14 Odisha 2023 10000 1315 30 3.805381 15 Uttar Pradesh 2019 26645 1606 73 2.343774 16 Uttar Pradesh 2020 26718 3796 73 1.705846 17 Uttar Pradesh 2021 27375 2025 75 2.783977 18 Uttar Pradesh 2022 27217 3075 85 2.25116...",
+        "execute_result: missing_fraction river_daily_mean_lag1 0.928192 river_daily_max_lag1 0.928192 river_daily_min 0.928180 river_obs_count 0.928180 river_measure_type 0.928180 river_daily_mean 0.928180 river_daily_max 0.928180 river_daily_max_roll3_mean 0.927223 river_daily_mean_roll3_mean 0.927223 event_year 0.875566 event_start 0.875566 event_end 0.875566 rainfall_lag7 0.004735 rainfall_lag3 0.002029 rainfall_lag1 0.000676 rainfall_roll7_mean 0.000000 rainfall_roll14_sum 0.000000 rainfall_roll14_mean 0.000000 rainfall_roll7_sum 0.000000 state 0.000000 rainfall_roll3_sum 0.000000 rainfall_roll3_mean 0.000000 day_of_year 0.000000 district 0.000000 year 0.000000",
+        "execute_result: state is_flood_event rows rainfall_mean rainfall_p95 \\ 0 Assam 0 41734 3.965371 21.363043 1 Assam 1 10311 12.142826 45.163968 2 Kerala 0 23226 5.896139 28.744231 3 Kerala 1 2338 16.643583 61.689227 4 Odisha 0 44786 3.014459 16.906088 5 Odisha 1 6164 8.977758 36.030224 6 Uttar Pradesh 0 120667 1.877703 10.883028 7 Uttar Pradesh 1 13933 5.535861 24.676849 river_mean 0 2.538873 1 2.438693 2 8.046728 3 4.382922 4 70.141942 5 430.853440 6 73.546338 7 79.985795",
+        "display_data: <Figure size 1000x500 with 1 Axes>",
+        "display_data: <Figure size 1200x350 with 1 Axes>",
+        "display_data: <Figure size 1200x350 with 1 Axes>",
+        "display_data: <Figure size 1200x350 with 1 Axes>",
+        "display_data: <Figure size 1200x350 with 1 Axes>",
+        "display_data: <Figure size 800x600 with 2 Axes>"
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "language": "python",
+          "name": "python3"
+        },
+        "language_info": {
+          "codemirror_mode": {
+            "name": "ipython",
+            "version": 3
+          },
+          "file_extension": ".py",
+          "mimetype": "text/x-python",
+          "name": "python",
+          "nbconvert_exporter": "python",
+          "pygments_lexer": "ipython3",
+          "version": "3.12.6"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\02_model_training.ipynb",
+      "size_bytes": 28039,
+      "cell_count": 18,
+      "code_cells": 12,
+      "markdown_cells": 6,
+      "execution_counted_cells": 11,
+      "execution_count_max": 11,
+      "output_count": 11,
+      "error_outputs": [],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "flood_masks",
+        "temporal_metadata",
+        "graph_gru"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2023"
+      ],
+      "referenced_paths": [
+        "dataset",
+        "data experiment",
+        "dataset, train_models",
+        "dataset_path = OUTPUT_DIR /",
+        "dataset.csv",
+        "dataset_path.exists(",
+        "dataset_path, parse_dates=[",
+        "dataset(fetch_soil=False",
+        "dataset_path, index=False",
+        "models(df, max_train_rows=60000, max_test_rows=40000",
+        "models"
+      ],
+      "output_evidence": [
+        "stream: C:\\Users\\anish\\AppData\\Local\\Temp\\ipykernel_16272\\419683476.py:3: DtypeWarning: Columns (4) have mixed types. Specify dtype option on import or set low_memory=False. df = pd.read_csv(dataset_path, parse_dates=['date', 'event_start', 'event_end'])",
+        "execute_result: (263159, 30)",
+        "execute_result: state district date rainfall_mm river_daily_mean is_flood_event 0 Assam BAKSA 2019-01-01 0.0 NaN 0 1 Assam BAKSA 2019-01-02 0.0 NaN 0 2 Assam BAKSA 2019-01-03 0.0 NaN 0 3 Assam BAKSA 2019-01-04 0.0 NaN 0 4 Assam BAKSA 2019-01-05 0.0 NaN 0",
+        "execute_result: fraction rows is_flood_event 0 0.875566 230413 1 0.124434 32746",
+        "execute_result: split state rows flood_rows 0 2023 Assam 10000 2127 1 2023 Kerala 5110 0 2 2023 Odisha 10000 1315 3 2023 Uttar Pradesh 26645 3431 4 train Assam 42045 8184 5 train Kerala 20454 2338 6 train Odisha 40950 4849 7 train Uttar Pradesh 107955 10502",
+        "execute_result: {'train_rows': 60000, 'test_rows': 40000, 'train_years': [2019, 2020, 2021, 2022], 'test_years': [2023], 'features': ['rainfall_mm', 'rainfall_roll3_mean', 'rainfall_roll3_sum', 'rainfall_roll7_mean', 'rainfall_roll7_sum', 'rainfall_roll14_mean', 'rainfall_roll14_sum', 'rainfall_lag1', 'rainfall_lag3', 'rainfall_lag7', 'river_daily_mean', 'river_daily_max', 'river_daily_min', 'river_obs_count', 'river_daily_mean_lag1', 'river_daily_mean_roll3_mean', 'river_daily_max_lag1', 'river_daily_max_roll3_mean', 'river_is_discharge', 'month', 'day_of_year', 'state', 'district']}",
+        "execute_result: model roc_auc accuracy flood_precision flood_recall flood_f1 0 random_forest 0.978151 0.918100 0.625555 0.954819 0.755887 1 xgboost 0.966391 0.904425 0.582057 0.994164 0.734237",
+        "execute_result: pred_0 pred_1 actual_0 31652 3036 actual_1 240 5072",
+        "execute_result: pred_0 pred_1 actual_0 30896 3792 actual_1 31 5281",
+        "execute_result: feature importance 0 num__day_of_year 0.275546 1 num__month 0.202534 2 num__rainfall_roll14_sum 0.087807 3 num__rainfall_roll7_mean 0.058123 4 num__rainfall_roll7_sum 0.055448 5 num__rainfall_roll14_mean 0.046174 6 num__rainfall_mm 0.034923 7 num__rainfall_lag1 0.032728 8 num__rainfall_lag7 0.032536 9 num__rainfall_roll3_sum 0.030480 10 num__rainfall_roll3_mean 0.029388 11 num__rainfall_lag3 0.028514 12 cat__state_Uttar Pradesh 0.011858 13 cat__state_Assam 0.011637 14 cat__state_Odisha 0.008081",
+        "execute_result: feature importance 0 num__month 0.263759 1 num__day_of_year 0.192973 2 cat__state_Assam 0.078439 3 cat__state_Odisha 0.071720 4 cat__state_Uttar Pradesh 0.052544 5 num__river_daily_min 0.044129 6 num__rainfall_roll14_mean 0.032027 7 num__rainfall_roll14_sum 0.031259 8 cat__state_Kerala 0.027956 9 num__rainfall_roll7_mean 0.025793 10 num__river_daily_mean 0.020856 11 num__river_daily_mean_roll3_mean 0.017346 12 num__river_is_discharge 0.016572 13 num__river_obs_count 0.013449 14 num__rainfall_roll3_sum 0.012374"
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "language": "python",
+          "name": "python3"
+        },
+        "language_info": {
+          "codemirror_mode": {
+            "name": "ipython",
+            "version": 3
+          },
+          "file_extension": ".py",
+          "mimetype": "text/x-python",
+          "name": "python",
+          "nbconvert_exporter": "python",
+          "pygments_lexer": "ipython3",
+          "version": "3.12.6"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Assam_pipeline1_s1_s2_dem_preprocessing_colab(1).ipynb",
+      "size_bytes": 2331866,
+      "cell_count": 24,
+      "code_cells": 12,
+      "markdown_cells": 12,
+      "execution_counted_cells": 2,
+      "execution_count_max": 11,
+      "output_count": 20,
+      "error_outputs": [
+        "error: KeyboardInterrupt: "
+      ],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2019-07-20",
+        "2019-08-20",
+        "2020",
+        "2020-07-15",
+        "2020-08-25",
+        "2021",
+        "2021-07-10",
+        "2021-08-20",
+        "2022",
+        "2022-07-05",
+        "2022-08-10",
+        "2023",
+        "2023-07-15",
+        "2023-08-25"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_Data/ASSAM_PRJ3/",
+        "masks from Sentinel-1 pre/flood change. If you already have validated masks, replace this cell with loading those masks into the same output filename pattern",
+        "masks look poor, adjust thresholds or replace quick masks with validated masks",
+        "data_*.csv",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "data = np.ma.filled(arr, 0).astype(np.float32, copy=False",
+        "data) & (np.abs(data) > 1e-6), axis=0",
+        "outputs already written to Drive",
+        "data = np.empty((target_profile[",
+        "data",
+        "data = np.nan_to_num(dem_data, nan=0.0",
+        "data = np.clip(dem_data, 0, 2700) / 2700",
+        "data.astype(np.float32",
+        "features without holding the full 10-channel scene in RAM",
+        "data=src.nodata",
+        "data=0.0",
+        "outputs were written or skipped",
+        "outputs",
+        "data for",
+        "data, skipping",
+        "data_{chunk_id}.csv",
+        "masks exist and are non-empty, or lower MIN_FLOOD_FRACTION / KEEP_EVERY_N_EMPTY",
+        "outputs saved to",
+        "data files"
+      ],
+      "output_evidence": [
+        "stream: Mounted at /content/drive",
+        "stream: DATA_ROOT: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3 OUTPUT_ROOT: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready",
+        "stream: S1 2019 folder: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2019_STACK counts: {'pre': 8, 'flood': 10, 'post': 4, 'window': 0, 'unknown': 0} selected: {'pre': 'July_08_to_July_18.tif', 'flood': 'August_01_to_August_11.tif', 'post': 'August_21_to_August_31.tif'} 2020 folder: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2020_STACK counts: {'pre': 17, 'flood': 11, 'post': 0, 'window': 0, 'unknown': 0} selected: {'pre': 'July_04_to_July_14.tif', 'flood': 'August_01_to_August_11.tif', 'post': None} 2021 folder: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2021_STACK counts: {'pre': 16, 'flood': 12, 'post': 5, 'window': 0, 'unknown': 0} selected: {'pre': 'June_30_to_July_10.tif', 'flood': 'August_01_to_August_11.tif', 'post': 'September_01_to_September_11.tif'...",
+        "display_data: year s1_folder s1_folder_exists \\ 0 2019 /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... True 1 2020 /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... True 2 2021 /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... True 3 2022 /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... True 4 2023 /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... True s1_tif_count s1_pre_count s1_flood_count selected_pre \\ 0 22 8 10 July_08_to_July_18.tif 1 28 17 11 July_04_to_July_14.tif 2 33 16 12 June_30_to_July_10.tif 3 17 7 10 June_25_to_July_05.tif 4 36 17 12 July_04_to_July_14.tif selected_flood \\ 0 August_01_to_August_11.tif 1 August_01_to_August_11.tif 2 August_01_to_August_11.tif 3 July_07_to_July_17.tif 4 August_01_to_August_11.tif s2_folder s2_folder_exists \\ 0 /content/drive/MyDrive/PRJ...",
+        "stream: If pre/flood counts are 0, edit S1_EVENT_FOLDERS or filename classification before continuing.",
+        "stream: === Processing 2019 === 2019 S1 pre: selected July_08_to_July_18.tif coverage~0.290 skip existing s1_pre_best_coverage.npy (4, 8556, 14085)",
+        "error: KeyboardInterrupt: ",
+        "stream: === Targeted resume 2022: ['s2'] === 2022: S2 reference grid from S1 pre June_01_to_June_11.tif skip existing s2_pre_best_coverage.npy (10, 8556, 14085) skip existing s2_flood_best_coverage.npy (10, 8556, 14085) 2022 S2 post: selected September_08_to_September_28-0000000000-0000000000.tif coverage~0.167 saved s2_post_best_coverage.npy (10, 8556, 14085) 2022: DEM exists -> (8556, 14085) === Targeted resume 2023: ['s1', 's2'] === 2023 S1 pre: selected July_04_to_July_14.tif coverage~0.290 saved s1_pre_best_coverage.npy (4, 8556, 14085) 2023 S1 flood: selected August_01_to_August_11.tif coverage~0.290 saved s1_flood_best_coverage.npy (4, 8556, 14085) 2023 S1 post: selected August_25_to_September_04.tif coverage~0.290 saved s1_post_best_coverage.npy (4, 8556, 14085) 2023 S2 pre: sel...",
+        "display_data: year sensor stage source \\ 0 2022 s2 pre /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... 1 2022 s2 flood /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... 2 2022 s2 post /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... 3 2023 s1 pre /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... 4 2023 s1 flood /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... 5 2023 s1 post /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1... 6 2023 s2 pre /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... 7 2023 s2 flood /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... 8 2023 s2 post /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2... array shape \\ 0 /content/drive/MyDrive/PRJ3_DATA/Assam_Pipelin... (10, 8556, 14085) 1 /content/drive/MyDrive/PRJ3_DATA/Assam_Pipelin... (10, 8556, 14085) 2 /content/drive/...",
+        "stream: === Repair S2 flood 2022 === 2022: S2 reference grid from S1 pre June_01_to_June_11.tif 2022 S2 flood: selected August_09_to_August_29-0000000000-0000000000.tif coverage~0.261 repaired s2_flood_best_coverage.npy (10, 8556, 14085) === Repair S2 flood 2023 === 2023: S2 reference grid from S1 pre July_04_to_July_14.tif 2023 S2 flood: selected August_19_to_September_08-0000000000-0000000000.tif coverage~0.293 repaired s2_flood_best_coverage.npy (10, 8556, 14085)",
+        "stream: 2019 mask saved: Assam_2019_quick_flood_mask.npy flood fraction: 0.0354496335031266 2020 mask saved: Assam_2020_quick_flood_mask.npy flood fraction: 0.053607140112882395 2021 mask saved: Assam_2021_quick_flood_mask.npy flood fraction: 0.05199143216990678 2022 mask saved: Assam_2022_quick_flood_mask.npy flood fraction: 0.0540519782134881 2023 mask saved: Assam_2023_quick_flood_mask.npy flood fraction: 0.051098337201021714",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "stream: === Patch extraction 2019 === saved chunk 0 patches: 1500 saved chunk 1 patches: 1500 saved final chunk 2 patches: 164 2019: candidate windows=7260, kept patches=3164 === Patch extraction 2020 === 2020 S1 post missing, using zero S1 post patches saved chunk 0 patches: 1500 saved chunk 1 patches: 1500 saved final chunk 2 patches: 150 2020: candidate windows=7260, kept patches=3150 === Patch extraction 2021 === saved chunk 0 patches: 1500 saved chunk 1 patches: 1500 saved final chunk 2 patches: 124 2021: candidate windows=7260, kept patches=3124 === Patch extraction 2022 === 2022 S1 post missing, using zero S1 post patches saved chunk 0 patches: 1500 saved chunk 1 patches: 1500 saved final chunk 2 patches: 202 2022: candidate windows=7260, kept patches=3202 === Patch extraction 20...",
+        "display_data: year patches 0 2019 3164 1 2020 3150 2 2021 3124 3 2022 3202 4 2023 3198",
+        "stream: Done. Model-ready outputs saved to: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready YEAR 2019 X_dem_0.npy (1500, 1, 128, 128) float32 X_dem_1.npy (1500, 1, 128, 128) float32 X_dem_2.npy (164, 1, 128, 128) float32 X_s1_flood_0.npy (1500, 4, 128, 128) float32 X_s1_flood_1.npy (1500, 4, 128, 128) float32 X_s1_flood_2.npy (164, 4, 128, 128) float32 X_s1_post_0.npy (1500, 4, 128, 128) float32 X_s1_post_1.npy (1500, 4, 128, 128) float32 X_s1_post_2.npy (164, 4, 128, 128) float32 X_s1_pre_0.npy (1500, 4, 128, 128) float32 X_s1_pre_1.npy (1500, 4, 128, 128) float32 X_s1_pre_2.npy (164, 4, 128, 128) float32 metadata files: 3 YEAR 2020 X_dem_0.npy (1500, 1, 128, 128) float32 X_dem_1.npy (1500, 1, 128, 128) float32 X_dem_2.npy (150, 1, 128, 128) float32 X_s1_flood_0.npy (1500,...",
+        "display_data: year patches 0 2019 3164 1 2020 3150 2 2021 3124 3 2022 3202 4 2023 3198"
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python",
+          "version": "3.12.6"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Assam_pipeline1_siamese_unet_tabular_colab.ipynb",
+      "size_bytes": 41652,
+      "cell_count": 20,
+      "code_cells": 11,
+      "markdown_cells": 9,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 0,
+      "error_outputs": [],
+      "executed_evidence": false,
+      "code_only_or_unexecuted": true,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/<year>/patches/",
+        "data_*.csv",
+        "checkpoints, saves per-chunk predictions, and skips prediction chunks that already exist. It stops after creating Assam",
+        "dataset; RF/XGBoost training happens later after merging all four states",
+        "data loader",
+        "datasets use `.repeat()` with fixed `steps_per_epoch`/`validation_steps`, so Keras always has data at every epoch boundary without retaining chunks in RAM",
+        "features plus absolute pre/flood feature differences, which makes the model focus on flood-related change while still using S2 and DEM context",
+        "checkpoints",
+        "masks and patch-level labels",
+        "dataset",
+        "features",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "dataset(manifest_df, batch_size=4, shuffle=True, seed=42, cache_size=0, preload=True, repeat=True",
+        "data.Dataset.from_generator(",
+        "data.Options(",
+        "dataset(train_manifest, batch_size=BATCH_SIZE, shuffle=True, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(val_manifest, batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(train_manifest.head(1), batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=0, preload=False, repeat=False",
+        "models.load_model(str(model_path), custom_objects=UNET_CUSTOM_OBJECTS, safe_mode=False",
+        "data=val_seq",
+        "data_{chunk_id}.csv",
+        "features_{int(row[",
+        "features = pd.concat(feature_parts, ignore_index=True",
+        "features.to_csv(OUTPUT_ROOT /",
+        "features.csv",
+        "features.shape",
+        "features.head(",
+        "features(paths, prefix",
+        "features = load_hydro_year_features(RAINFALL_CSVS",
+        "features = load_hydro_year_features(RIVER_LEVEL_CSVS",
+        "features = rain_features.merge(river_features, on=",
+        "features.merge(hydro_features, on=",
+        "dataset.csv"
+      ],
+      "output_evidence": [],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Assam_pipeline1_siamese_unet_tabular_withOutputs.ipynb",
+      "size_bytes": 1513989,
+      "cell_count": 28,
+      "code_cells": 19,
+      "markdown_cells": 9,
+      "execution_counted_cells": 13,
+      "execution_count_max": 19,
+      "output_count": 56,
+      "error_outputs": [
+        "error: NotImplementedError: Exception encountered when calling Lambda.call(). \u001b[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.\u001b[0m Arguments received by Lambda.call(): \u2022 args=(['<KerasTensor shape=(None, 8, 8, 288), dtype=float32, sparse=False, ragged=False, name=keras_tensor_418>', '<KerasTensor shape=(None, 8, 8, 288), dtype=float32, sparse=False, ragged=False, name=keras_tensor_412>'],) \u2022 kwargs={'mask': ['None', 'None']}",
+        "error: KeyboardInterrupt: "
+      ],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/<year>/patches/",
+        "data_*.csv",
+        "checkpoints, saves per-chunk predictions, and skips prediction chunks that already exist. It stops after creating Assam",
+        "dataset; RF/XGBoost training happens later after merging all four states",
+        "data loader",
+        "datasets use `.repeat()` with fixed `steps_per_epoch`/`validation_steps`, so Keras always has data at every epoch boundary without retaining chunks in RAM",
+        "features plus absolute pre/flood feature differences, which makes the model focus on flood-related change while still using S2 and DEM context",
+        "checkpoints",
+        "masks and patch-level labels",
+        "dataset",
+        "features",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "dataset(manifest_df, batch_size=4, shuffle=True, seed=42, cache_size=0, preload=True, repeat=True",
+        "data.Dataset.from_generator(",
+        "data.Options(",
+        "dataset(train_manifest, batch_size=BATCH_SIZE, shuffle=True, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(val_manifest, batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(train_manifest.head(1), batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=0, preload=False, repeat=False",
+        "models.load_model(str(model_path), custom_objects=UNET_CUSTOM_OBJECTS, safe_mode=False",
+        "data=val_seq",
+        "models.load_model(str(best_model_path), custom_objects={",
+        "data_{chunk_id}.csv",
+        "features_{int(row[",
+        "features = pd.concat(feature_parts, ignore_index=True",
+        "features.to_csv(OUTPUT_ROOT /",
+        "features.csv",
+        "features.shape",
+        "features.head(",
+        "features(paths, prefix",
+        "features = load_hydro_year_features(RAINFALL_CSVS",
+        "features = load_hydro_year_features(RIVER_LEVEL_CSVS",
+        "features = rain_features.merge(river_features, on=",
+        "features.merge(hydro_features, on=",
+        "dataset.csv"
+      ],
+      "output_evidence": [
+        "stream: Mounted at /content/drive",
+        "stream: TensorFlow: 2.20.0 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+        "stream: DATA_ROOT: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready OUTPUT_ROOT: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs",
+        "stream: Valid chunks: 15 patches: 15838",
+        "display_data: year patches 0 2019 3164 1 2020 3150 2 2021 3124 3 2022 3202 4 2023 3198",
+        "stream: Input channels per branch: 15 Train patches: 12640 Val patches: 3198 Train steps: 3161 Val steps: 800 Batch: (4, 128, 128, 15) (4, 128, 128, 15) (4, 128, 128, 1)",
+        "execute_result: 400",
+        "display_data: \u001b[1mModel: \"assam_siamese_unet\"\u001b[0m",
+        "display_data: \u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513 \u2503\u001b[1m \u001b[0m\u001b[1mLayer (type) \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mOutput Shape \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1m Param #\u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mConnected to \u001b[0m\u001b[1m \u001b[0m\u2503 \u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529 \u2502 flood (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 pre (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 shared_encoder \u2502 [(\u001b[3...",
+        "display_data: \u001b[1m Total params: \u001b[0m\u001b[38;5;34m4,448,833\u001b[0m (16.97 MB)",
+        "display_data: \u001b[1m Trainable params: \u001b[0m\u001b[38;5;34m4,444,801\u001b[0m (16.96 MB)",
+        "display_data: \u001b[1m Non-trainable params: \u001b[0m\u001b[38;5;34m4,032\u001b[0m (15.75 KB)",
+        "display_data: \u001b[1mModel: \"assam_siamese_unet\"\u001b[0m",
+        "display_data: \u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513 \u2503\u001b[1m \u001b[0m\u001b[1mLayer (type) \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mOutput Shape \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1m Param #\u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mConnected to \u001b[0m\u001b[1m \u001b[0m\u2503 \u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529 \u2502 flood (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 pre (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 shared_encoder \u2502 [(\u001b[3...",
+        "display_data: \u001b[1m Total params: \u001b[0m\u001b[38;5;34m4,448,833\u001b[0m (16.97 MB)",
+        "display_data: \u001b[1m Trainable params: \u001b[0m\u001b[38;5;34m4,444,801\u001b[0m (16.96 MB)",
+        "display_data: \u001b[1m Non-trainable params: \u001b[0m\u001b[38;5;34m4,032\u001b[0m (15.75 KB)",
+        "stream: Epoch 21/25 \u001b[1m3161/3161\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m0s\u001b[0m 128ms/step - binary_iou: 0.7896 - dice_coef: 0.8750 - loss: 0.1940 Epoch 21: val_dice_coef improved from None to 0.66453, saving model to /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/checkpoints/assam_siamese_unet_best.keras Epoch 21: finished saving model to /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/checkpoints/assam_siamese_unet_best.keras \u001b[1m3161/3161\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m582s\u001b[0m 170ms/step - binary_iou: 0.8060 - dice_coef: 0.8899 - loss: 0.1727 - val_binary_iou: 0.4961 - val_dice_coef: 0.6645 - val_loss: 1.0003 - learning_rate: 2.5000e-05 Epoch 22/25 \u001b[1m3161/3161\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m0s\u001b[0m...",
+        "error: NotImplementedError: Exception encountered when calling Lambda.call(). \u001b[1mWe could not automatically infer the shape of the Lambda's output. Please specify the `output_shape` argument for this Lambda layer.\u001b[0m Arguments received by Lambda.call(): \u2022 args=(['<KerasTensor shape=(None, 8, 8, 288), dtype=float32, sparse=False, ragged=False, name=keras_tensor_418>', '<KerasTensor shape=(None, 8, 8, 288), dtype=float32, sparse=False, ragged=False, name=keras_tensor_412>'],) \u2022 kwargs={'mask': ['None', 'None']}",
+        "stream: Flood : -0.14285715 0.14285715 0.009523811 Label : 0.0 0.0 0.0 Pred : 1.5848023e-17 5.9827994e-07 1.0995729e-10",
+        "stream: {'binary_iou': 0.7381688952445984, 'dice_coef': 0.8577132225036621, 'loss': 0.250375360250473}",
+        "stream: Checkpoint has legacy Lambda layers without output_shape; rebuilding model and loading weights. Loaded best model: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/checkpoints/assam_siamese_unet_best.keras \u001b[1m800/800\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m45s\u001b[0m 46ms/step - binary_iou: 0.7382 - dice_coef: 0.8577 - loss: 0.2504 {'binary_iou': 0.7381688952445984, 'dice_coef': 0.8577132225036621, 'loss': 0.250375360250473} Found flooded patch",
+        "display_data: <Figure size 1200x800 with 12 Axes>",
+        "stream: Checkpoint has legacy Lambda layers without output_shape; rebuilding model and loading weights.",
+        "stream: /usr/local/lib/python3.12/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 114 variables. saveable.load_own_variables(weights_store.get(inner_path))",
+        "stream: Loaded best model: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/checkpoints/assam_siamese_unet_best.keras",
+        "error: KeyboardInterrupt: ",
+        "stream: 2019 chunk 0: prediction exists, skipping Predicting 2019 chunk 1 Predicting 2019 chunk 2 Predicting 2020 chunk 0 Predicting 2020 chunk 1 Predicting 2020 chunk 2 Predicting 2021 chunk 0 Predicting 2021 chunk 1 Predicting 2021 chunk 2 Predicting 2022 chunk 0 Predicting 2022 chunk 1 Predicting 2022 chunk 2 Predicting 2023 chunk 0 Predicting 2023 chunk 1 Predicting 2023 chunk 2",
+        "display_data: year label_flood_fraction pred_flood_fraction is_flood 0 2019 0.082130 0.076478 0.566056 1 2020 0.124893 0.112404 0.594603 2 2021 0.122103 0.105269 0.592190 3 2022 0.123927 0.107454 0.625234 4 2023 0.117275 0.101625 0.630081",
+        "stream: Saved patch predictions: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/assam_unet_patch_predictions.csv",
+        "stream: Building features: 2019 0",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2019 1",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2019 2",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2020 0",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2020 1",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2020 2",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2021 0",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2021 1",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2021 2",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2022 0",
+        "stream: /tmp/ipykernel_405/1925439546.py:24: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_405/1925439546.py:21: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_405/1925439546.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Rainfall.csv -> FOUND /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Riverlevel.csv -> FOUND",
+        "stream: Rainfall file: /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Rainfall.csv River file : /content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Riverlevel.csv Rainfall columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name'] River columns: ['_id', 'SlNo', 'Station', 'Agency', 'State LGD Code', 'State', 'District LGD Code', 'District', 'Tehsil', 'Block', 'Village', 'River', 'Basin', 'Tributary', 'Subtributary', 'SubSubtributary', 'Local River', 'Latitude', 'Longitude', 'Is_DischargeDataAvailable', 'RL_of_zeroGauge', 'MeanSeaLevel', 'Datetime', 'River Water Level Telemetry Hourly (meter)']",
+        "stream: '# CSV-File created with merge-csv.com\\n' '# -----------------------------------------------------------\\n' '\\n' 'State,District,Date,Year,Month,Avg_rainfall,Agency_name\\n' 'Assam,Dima Hasao,2019-11-24,2019,11,0.0,IMD GRID MODEL\\n' 'Assam,Dima Hasao,2019-11-28,2019,11,0.0,IMD GRID MODEL\\n' 'Assam,Dima Hasao,2019-12-05,2019,12,0.0,IMD GRID MODEL\\n' 'Assam,Dima Hasao,2019-12-09,2019,12,0.0,IMD GRID MODEL\\n' 'Assam,Dima Hasao,2019-12-15,2019,12,0.0,IMD GRID MODEL\\n' 'Assam,Dima Hasao,2019-12-20,2019,12,0.0,IMD GRID MODEL\\n'",
+        "stream: /tmp/ipykernel_405/798921497.py:11: UserWarning: Parsing dates in %d-%m-%Y %H:%M format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning. df[date_cols[0]] = pd.to_datetime(df[date_cols[0]], errors='coerce')",
+        "stream: Aligned Assam tabular dataset: (15838, 287) Saved: /content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/assam_aligned_tabular_dataset.csv",
+        "display_data: state year chunk_id local_patch X_s1_pre_c0_mean X_s1_pre_c0_std \\ 0 Assam 2019 0 0 0.0 0.0 1 Assam 2019 0 1 0.0 0.0 2 Assam 2019 0 2 0.0 0.0 3 Assam 2019 0 3 0.0 0.0 4 Assam 2019 0 4 0.0 0.0 X_s1_pre_c0_min X_s1_pre_c0_max X_s1_pre_c1_mean X_s1_pre_c1_std ... \\ 0 0.0 0.0 0.142857 0.0 ... 1 0.0 0.0 0.142857 0.0 ... 2 0.0 0.0 0.142857 0.0 ... 3 0.0 0.0 0.142857 0.0 ... 4 0.0 0.0 0.142857 0.0 ... river_RL_of_zeroGauge_min river_RL_of_zeroGauge_std \\ 0 0.0 0.0 1 0.0 0.0 2 0.0 0.0 3 0.0 0.0 4 0.0 0.0 river_MeanSeaLevel_mean river_MeanSeaLevel_max river_MeanSeaLevel_min \\ 0 0.0 0.0 0.0 1 0.0 0.0 0.0 2 0.0 0.0 0.0 3 0.0 0.0 0.0 4 0.0 0.0 0.0 river_MeanSeaLevel_std \\ 0 0.0 1 0.0 2 0.0 3 0.0 4 0.0 river_River Water Level Telemetry Hourly (meter)_mean \\ 0 0.0 1 0.0 2 0.0 3 0.0 4 0...."
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Kerala_pipeline1_s1_s2_dem_preprocessing_colab.ipynb",
+      "size_bytes": 3461647,
+      "cell_count": 23,
+      "code_cells": 11,
+      "markdown_cells": 12,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 18,
+      "error_outputs": [],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2018",
+        "2018-06-01",
+        "2018-08-19",
+        "2019",
+        "2019-08-01",
+        "2019-08-31",
+        "2020",
+        "2020-06-01",
+        "2020-08-18",
+        "2021",
+        "2021-10-11",
+        "2021-10-26",
+        "2022",
+        "2022-08-01",
+        "2022-09-10"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_Data/KERELA_PRJ3/",
+        "masks from Sentinel-1 pre/flood change. If you already have validated masks, replace this cell with loading those masks into the same output filename pattern",
+        "masks look poor, adjust thresholds or replace quick masks with validated masks",
+        "data_*.csv",
+        "/content/drive/MyDrive/.../Kerala_Pipeline1_Model_Ready/<year>/patches/",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "data = np.ma.filled(arr, 0).astype(np.float32, copy=False",
+        "data) & (np.abs(data) > 1e-6), axis=0",
+        "outputs already written to Drive",
+        "data = np.empty((target_profile[",
+        "data",
+        "data = np.nan_to_num(dem_data, nan=0.0",
+        "data = np.clip(dem_data, 0, 2700) / 2700",
+        "data.astype(np.float32",
+        "features without holding the full 10-channel scene in RAM",
+        "data=src.nodata",
+        "data=0.0",
+        "data for",
+        "data, skipping",
+        "data_{chunk_id}.csv",
+        "masks",
+        "masks are empty, lower MIN_FLOOD_FRACTION or KEEP_EVERY_N_EMPTY",
+        "outputs saved to",
+        "data files"
+      ],
+      "output_evidence": [
+        "stream: Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount(\"/content/drive\", force_remount=True).",
+        "stream: DRIVE_ROOT: /content/drive/MyDrive/PRJ3_DATA DATA_ROOT: /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3 OUTPUT_ROOT: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready",
+        "stream: Drive already mounted at /content/drive; to attempt to forcibly remount, call drive.mount(\"/content/drive\", force_remount=True).",
+        "stream: S1 2018 folder: /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2018_STACK counts: {'pre': 2, 'flood': 9, 'post': 2, 'window': 0, 'unknown': 0} selected: {'pre': 'May_11_to_May_31.tif', 'flood': 'July_10_to_July_30.tif', 'post': 'August_19_to_September_08.tif'} 2019 folder: /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2019_STACK counts: {'pre': 2, 'flood': 5, 'post': 1, 'window': 0, 'unknown': 0} selected: {'pre': 'July_11_to_July_31.tif', 'flood': 'August_10_to_August_30.tif', 'post': 'September_09_to_September_29.tif'} 2020 folder: /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2020_STACK counts: {'pre': 2, 'flood': 9, 'post': 3, 'window': 0, 'unknown': 0} selected: {'pre': 'May_11_to_May_31.tif', 'flood': 'July_10_to_July_30.tif', 'post': 'August_19_t...",
+        "display_data: year s1_folder s1_folder_exists \\ 0 2018 /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S... True 1 2019 /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S... True 2 2020 /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S... True 3 2021 /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S... True 4 2022 /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S... True s1_tif_count s1_pre_count s1_flood_count selected_pre \\ 0 13 2 9 May_11_to_May_31.tif 1 8 2 5 July_11_to_July_31.tif 2 14 2 9 May_11_to_May_31.tif 3 8 3 3 September_21_to_October_11.tif 4 9 2 6 July_11_to_July_31.tif selected_flood \\ 0 July_10_to_July_30.tif 1 August_10_to_August_30.tif 2 July_10_to_July_30.tif 3 October_11_to_October_31.tif 4 August_10_to_August_30.tif s2_folder s2_folder_exists \\ 0 /content/drive/MyDrive/PRJ3_DATA/KE...",
+        "stream: If pre/flood counts are 0, edit S1_EVENT_FOLDERS or filename classification before continuing.",
+        "stream: === Processing 2018 === 2018 S1 pre: selected May_01_to_May_21.tif coverage~0.275 saved s1_pre_best_coverage.npy (4, 10005, 5634) sources: 1 2018 S1 flood: selected August_09_to_August_29.tif coverage~0.275 saved s1_flood_best_coverage.npy (4, 10005, 5634) sources: 1 2018 S1 post: selected August_19_to_September_08.tif coverage~0.275 saved s1_post_best_coverage.npy (4, 10005, 5634) sources: 1 2018 S2 pre: selected May_11_to_May_31.tif coverage~0.275 saved s2_pre_best_coverage.npy (10, 10005, 5634) sources: 1 2018 S2 flood: selected August_09_to_August_29.tif coverage~0.275 saved s2_flood_best_coverage.npy (10, 10005, 5634) sources: 1 2018 S2 post: selected August_19_to_September_08.tif coverage~0.275 saved s2_post_best_coverage.npy (10, 10005, 5634) sources: 1 2018: DEM saved ->...",
+        "display_data: year sensor stage files 0 2018 dem static 1 1 2018 s1 flood 1 2 2018 s1 post 1 3 2018 s1 pre 1 4 2018 s2 flood 1 5 2018 s2 post 1 6 2018 s2 pre 1 7 2019 dem static 1 8 2019 s1 flood 1 9 2019 s1 post 1 10 2019 s1 pre 1 11 2019 s2 flood 1 12 2019 s2 pre 1 13 2020 dem static 1 14 2020 s1 flood 1 15 2020 s1 post 1 16 2020 s1 pre 1 17 2020 s2 flood 1 18 2020 s2 post 1 19 2020 s2 pre 1 20 2021 dem static 1 21 2021 s1 flood 1 22 2021 s1 post 1 23 2021 s1 pre 1 24 2021 s2 flood 1 25 2021 s2 post 1 26 2021 s2 pre 1 27 2022 dem static 1 28 2022 s1 flood 1 29 2022 s1 post 1 30 2022 s1 pre 1 31 2022 s2 flood 1 32 2022 s2 post 1 33 2022 s2 pre 1",
+        "stream: 2018 mask saved: Kerala_2018_quick_flood_mask.npy flood fraction: 0.009276192574639198 2019 mask saved: Kerala_2019_quick_flood_mask.npy flood fraction: 0.010859142668637283 2020 mask saved: Kerala_2020_quick_flood_mask.npy flood fraction: 0.012213364386319443 2021 mask saved: Kerala_2021_quick_flood_mask.npy flood fraction: 0.011255146299764566 2022 mask saved: Kerala_2022_quick_flood_mask.npy flood fraction: 0.01740109710852774",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "display_data: <Figure size 3000x500 with 12 Axes>",
+        "stream: === Patch extraction 2018 === 2018 S1 baseline: s1_pre_best_coverage.npy 2018 S1 flood: s1_flood_best_coverage.npy saved final chunk 0 patches: 977 2018: candidate windows=3432, kept patches=977 === Patch extraction 2019 === 2019 S2 post missing, using zero S2 patches 2019 S1 baseline: s1_pre_best_coverage.npy 2019 S1 flood: s1_flood_best_coverage.npy saved final chunk 0 patches: 1180 2019: candidate windows=3432, kept patches=1180 === Patch extraction 2020 === 2020 S1 baseline: s1_pre_best_coverage.npy 2020 S1 flood: s1_flood_best_coverage.npy saved final chunk 0 patches: 1330 2020: candidate windows=3432, kept patches=1330 === Patch extraction 2021 === 2021 S1 baseline: s1_pre_best_coverage.npy 2021 S1 flood: s1_flood_best_coverage.npy saved final chunk 0 patches: 1350 2021: c...",
+        "display_data: year patches 0 2018 977 1 2019 1180 2 2020 1330 3 2021 1350 4 2022 1458",
+        "stream: Done. Model-ready outputs saved to: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready YEAR 2018 X_dem_0.npy (977, 1, 128, 128) float32 X_s1_flood_0.npy (977, 4, 128, 128) float32 X_s1_post_0.npy (977, 4, 128, 128) float32 X_s1_pre_0.npy (977, 4, 128, 128) float32 X_s2_flood_0.npy (977, 10, 128, 128) float32 X_s2_post_0.npy (977, 10, 128, 128) float32 X_s2_pre_0.npy (977, 10, 128, 128) float32 y_mask_0.npy (977, 1, 128, 128) uint8 metadata files: 1 YEAR 2019 X_dem_0.npy (1180, 1, 128, 128) float32 X_s1_flood_0.npy (1180, 4, 128, 128) float32 X_s1_post_0.npy (1180, 4, 128, 128) float32 X_s1_pre_0.npy (1180, 4, 128, 128) float32 X_s2_flood_0.npy (1180, 10, 128, 128) float32 X_s2_post_0.npy (1180, 10, 128, 128) float32 X_s2_pre_0.npy (1180, 10, 128, 128) float32 y_mask_0...",
+        "display_data: year patches 0 2018 977 1 2019 1180 2 2020 1330 3 2021 1350 4 2022 1458"
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python",
+          "version": "3.12.6"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Kerala_pipeline1_siamese_unet_tabular_colab.ipynb",
+      "size_bytes": 820429,
+      "cell_count": 29,
+      "code_cells": 20,
+      "markdown_cells": 9,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 51,
+      "error_outputs": [
+        "error: IndexError: list index out of range"
+      ],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready/<year>/patches/",
+        "data_*.csv",
+        "checkpoints, saves per-chunk predictions, and skips prediction chunks that already exist. It stops after creating Kerala",
+        "dataset; RF/XGBoost training happens later after merging all four states",
+        "data loader",
+        "datasets use `.repeat()` with fixed `steps_per_epoch`/`validation_steps`, so Keras always has data at every epoch boundary without retaining chunks in RAM",
+        "features plus absolute pre/flood feature differences, which makes the model focus on flood-related change while still using S2 and DEM context",
+        "checkpoints",
+        "masks and patch-level labels",
+        "dataset",
+        "features",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "dataset(manifest_df, batch_size=4, shuffle=True, seed=42, cache_size=0, preload=True, repeat=True",
+        "data.Dataset.from_generator(",
+        "data.Options(",
+        "dataset(train_manifest, batch_size=BATCH_SIZE, shuffle=True, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(val_manifest, batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(train_manifest.head(1), batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=0, preload=False, repeat=False",
+        "models.load_model(str(model_path), custom_objects=UNET_CUSTOM_OBJECTS, safe_mode=False",
+        "data=val_seq",
+        "data_{chunk_id}.csv",
+        "features_{int(row[",
+        "features = pd.concat(feature_parts, ignore_index=True",
+        "features.to_csv(OUTPUT_ROOT /",
+        "features.csv",
+        "features.shape",
+        "features.head(",
+        "data is stored as multiple yearly CSV files, for example",
+        "dataset will still be created with image/U-Net features only",
+        "features(paths",
+        "features = load_hydro_features(HYDRO_CSVS",
+        "features.merge(hydro_features, on=",
+        "dataset.csv",
+        "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_aligned_tabular_dataset.csv",
+        "features(paths, prefix",
+        "features = load_hydro_year_features(RAINFALL_CSVS",
+        "features = load_hydro_year_features(RIVER_LEVEL_CSVS",
+        "features = rain_features.merge(river_features, on="
+      ],
+      "output_evidence": [
+        "stream: Mounted at /content/drive",
+        "stream: TensorFlow: 2.20.0 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+        "stream: DATA_ROOT: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready OUTPUT_ROOT: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs",
+        "stream: Valid chunks: 5 patches: 6295",
+        "display_data: year patches 0 2018 977 1 2019 1180 2 2020 1330 3 2021 1350 4 2022 1458",
+        "stream: Input channels per branch: 15 Train patches: 4837 Val patches: 1458 Train steps: 1211 Val steps: 365 Batch: (4, 128, 128, 15) (4, 128, 128, 15) (4, 128, 128, 1)",
+        "execute_result: 400",
+        "display_data: \u001b[1mModel: \"kerala_siamese_unet\"\u001b[0m",
+        "display_data: \u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513 \u2503\u001b[1m \u001b[0m\u001b[1mLayer (type) \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mOutput Shape \u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1m Param #\u001b[0m\u001b[1m \u001b[0m\u2503\u001b[1m \u001b[0m\u001b[1mConnected to \u001b[0m\u001b[1m \u001b[0m\u2503 \u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529 \u2502 flood (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 pre (\u001b[38;5;33mInputLayer\u001b[0m) \u2502 (\u001b[38;5;45mNone\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u001b[38;5;34m128\u001b[0m, \u2502 \u001b[38;5;34m0\u001b[0m \u2502 - \u2502 \u2502 \u2502 \u001b[38;5;34m15\u001b[0m) \u2502 \u2502 \u2502 \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524 \u2502 shared_encoder \u2502 [(\u001b[3...",
+        "display_data: \u001b[1m Total params: \u001b[0m\u001b[38;5;34m4,448,833\u001b[0m (16.97 MB)",
+        "display_data: \u001b[1m Trainable params: \u001b[0m\u001b[38;5;34m4,444,801\u001b[0m (16.96 MB)",
+        "display_data: \u001b[1m Non-trainable params: \u001b[0m\u001b[38;5;34m4,032\u001b[0m (15.75 KB)",
+        "stream: Epoch 1/25 \u001b[1m1211/1211\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m0s\u001b[0m 117ms/step - binary_iou: 0.1288 - dice_coef: 0.0709 - loss: 1.2310 Epoch 1: val_dice_coef improved from None to 0.11241, saving model to /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/checkpoints/kerala_siamese_unet_best.keras Epoch 1: finished saving model to /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/checkpoints/kerala_siamese_unet_best.keras \u001b[1m1211/1211\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m248s\u001b[0m 161ms/step - binary_iou: 0.2248 - dice_coef: 0.0998 - loss: 1.1105 - val_binary_iou: 0.1759 - val_dice_coef: 0.1124 - val_loss: 1.1598 - learning_rate: 1.0000e-04 Epoch 2/25 \u001b[1m1211/1211\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m0s\u001b[0m...",
+        "stream: Loaded best model: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/checkpoints/kerala_siamese_unet_best.keras \u001b[1m365/365\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m35s\u001b[0m 61ms/step - binary_iou: 0.4877 - dice_coef: 0.7181 - loss: 0.3819 {'binary_iou': 0.48774778842926025, 'dice_coef': 0.7181446552276611, 'loss': 0.3818803131580353}",
+        "stream: Loaded best model: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/checkpoints/kerala_siamese_unet_best.keras \u001b[1m365/365\u001b[0m \u001b[32m\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u001b[0m\u001b[37m\u001b[0m \u001b[1m22s\u001b[0m 38ms/step - binary_iou: 0.4877 - dice_coef: 0.7181 - loss: 0.3819 {'binary_iou': 0.48774778842926025, 'dice_coef': 0.7181446552276611, 'loss': 0.3818803131580353} Found flooded patch",
+        "display_data: <Figure size 1200x800 with 12 Axes>",
+        "stream: Predicting 2018 chunk 0 Predicting 2019 chunk 0 Predicting 2020 chunk 0 Predicting 2021 chunk 0 Predicting 2022 chunk 0",
+        "display_data: year label_flood_fraction pred_flood_fraction is_flood 0 2018 0.030133 0.028546 0.301945 1 2019 0.030025 0.026445 0.321186 2 2020 0.030648 0.025790 0.348872 3 2021 0.027914 0.020948 0.322963 4 2022 0.040674 0.039267 0.482167",
+        "stream: Saved patch predictions: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_unet_patch_predictions.csv",
+        "stream: Building features: 2018 0",
+        "stream: /tmp/ipykernel_489/1785242240.py:25: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_489/1785242240.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_489/1785242240.py:23: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2019 0",
+        "stream: /tmp/ipykernel_489/1785242240.py:25: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_489/1785242240.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_489/1785242240.py:23: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2020 0",
+        "stream: /tmp/ipykernel_489/1785242240.py:25: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_489/1785242240.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_489/1785242240.py:23: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2021 0",
+        "stream: /tmp/ipykernel_489/1785242240.py:25: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_489/1785242240.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_489/1785242240.py:23: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Building features: 2022 0",
+        "stream: /tmp/ipykernel_489/1785242240.py:25: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_max'] = maxs[:, c] /tmp/ipykernel_489/1785242240.py:22: PerformanceWarning: DataFrame is highly fragmented. This is usually the result of calling `frame.insert` many times, which has poor performance. Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()` df[f'{base}_mean'] = means[:, c] /tmp/ipykernel_489/1785242240.py:23: PerformanceWarning: DataFrame is highly fragmented. This is usua...",
+        "stream: Feature table: (6295, 238)",
+        "display_data: year chunk_id local_patch X_s1_pre_c0_mean X_s1_pre_c0_std \\ 0 2018 0 0 0.0 0.0 1 2018 0 1 0.0 0.0 2 2018 0 2 0.0 0.0 3 2018 0 3 0.0 0.0 4 2018 0 4 0.0 0.0 X_s1_pre_c0_min X_s1_pre_c0_max X_s1_pre_c1_mean X_s1_pre_c1_std \\ 0 0.0 0.0 0.142857 0.0 1 0.0 0.0 0.142857 0.0 2 0.0 0.0 0.142857 0.0 3 0.0 0.0 0.142857 0.0 4 0.0 0.0 0.142857 0.0 X_s1_pre_c1_min ... s2_change_c9_std s2_change_c9_min s2_change_c9_max \\ 0 0.142857 ... 0.0 0.0 0.0 1 0.142857 ... 0.0 0.0 0.0 2 0.142857 ... 0.0 0.0 0.0 3 0.142857 ... 0.0 0.0 0.0 4 0.142857 ... 0.0 0.0 0.0 row col flood_fraction is_empty_kept pred_flood_fraction \\ 0 0 896 0.0 True 4.646817e-10 1 0 1536 0.0 True 4.646817e-10 2 0 2176 0.0 True 4.646817e-10 3 0 2816 0.0 True 4.646817e-10 4 0 3456 0.0 True 4.646817e-10 label_flood_fraction is_...",
+        "stream: HYDRO_ROOT: /content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3 CSV files found: 7 FOUND Kerala_2018.csv FOUND Kerala_2019.csv FOUND Kerala_2020.csv FOUND Kerala_2021.csv FOUND Kerala_2022.csv FOUND Kerala_Riverlevel.csv FOUND kerala_2023.csv",
+        "stream: CSV file: Kerala_2018.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Kottayam 2018-05-01 2018 5 0.018582 IMD GRID MODEL 1 Kerala Kottayam 2018-05-03 2018 5 1.033444 IMD GRID MODEL 2 Kerala Kottayam 2018-05-06 2018 5 1.116617 IMD GRID MODEL 3 Kerala Kottayam 2018-05-14 2018 5 12.774147 IMD GRID MODEL 4 Kerala Kottayam 2018-05-15 2018 5 8.404270 IMD GRID MODEL",
+        "stream: CSV file: Kerala_2019.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Alappuzha 2019-01-04 2019 1 0.0 IMD GRID MODEL 1 Kerala Alappuzha 2019-01-09 2019 1 0.0 IMD GRID MODEL 2 Kerala Alappuzha 2019-01-21 2019 1 0.0 IMD GRID MODEL 3 Kerala Alappuzha 2019-01-26 2019 1 0.0 IMD GRID MODEL 4 Kerala Alappuzha 2019-02-04 2019 2 0.0 IMD GRID MODEL",
+        "stream: CSV file: Kerala_2020.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Alappuzha 2020-01-09 2020 1 0.000000 IMD GRID MODEL 1 Kerala Alappuzha 2020-01-11 2020 1 0.000000 IMD GRID MODEL 2 Kerala Alappuzha 2020-01-13 2020 1 0.000000 IMD GRID MODEL 3 Kerala Idukki 2020-07-19 2020 7 3.837014 IMD GRID MODEL 4 Kerala Idukki 2020-07-21 2020 7 34.803120 IMD GRID MODEL",
+        "stream: CSV file: Kerala_2021.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Alappuzha 2021-01-03 2021 1 0.000000 IMD GRID MODEL 1 Kerala Alappuzha 2021-01-08 2021 1 17.677976 IMD GRID MODEL 2 Kerala Alappuzha 2021-01-09 2021 1 30.056162 IMD GRID MODEL 3 Kerala Alappuzha 2021-01-10 2021 1 2.568314 IMD GRID MODEL 4 Kerala Alappuzha 2021-01-26 2021 1 0.000000 IMD GRID MODEL",
+        "stream: CSV file: Kerala_2022.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Kannur 2022-03-14 2022 3 0.000000 IMD GRID MODEL 1 Kerala Kannur 2022-03-15 2022 3 0.000000 IMD GRID MODEL 2 Kerala Kannur 2022-03-17 2022 3 0.000000 IMD GRID MODEL 3 Kerala Kannur 2022-03-18 2022 3 0.000000 IMD GRID MODEL 4 Kerala Kannur 2022-03-19 2022 3 3.593334 IMD GRID MODEL",
+        "stream: CSV file: Kerala_Riverlevel.csv columns: ['_id', 'SlNo', 'Station', 'Agency', 'State LGD Code', 'State', 'District LGD Code', 'District', 'Tehsil', 'Block', 'Village', 'River', 'Basin', 'Tributary', 'Subtributary', 'SubSubtributary', 'Local River', 'Latitude', 'Longitude', 'Is_DischargeDataAvailable', 'RL_of_zeroGauge', 'MeanSeaLevel', 'Data Acquisition Time', 'River Water Level Telemetry Hourly (meter)']",
+        "display_data: _id SlNo Station Agency State LGD Code State \\ 0 1 1 ANGADIMOGAR Kerala SW 32 Kerala 1 2 2 ANGADIMOGAR Kerala SW 32 Kerala 2 3 3 ANGADIMOGAR Kerala SW 32 Kerala 3 4 4 ANGADIMOGAR Kerala SW 32 Kerala 4 5 5 ANGADIMOGAR Kerala SW 32 Kerala District LGD Code District Tehsil Block ... Subtributary \\ 0 558 KASARAGOD KANHANGAD - ... - 1 558 KASARAGOD KANHANGAD - ... - 2 558 KASARAGOD KANHANGAD - ... - 3 558 KASARAGOD KANHANGAD - ... - 4 558 KASARAGOD KANHANGAD - ... - SubSubtributary Local River Latitude Longitude Is_DischargeDataAvailable \\ 0 - - 12.683056 75.008333 No 1 - - 12.683056 75.008333 No 2 - - 12.683056 75.008333 No 3 - - 12.683056 75.008333 No 4 - - 12.683056 75.008333 No RL_of_zeroGauge MeanSeaLevel Data Acquisition Time \\ 0 0 0 15-06-2021 22:05 1 0 0 15-06-2021 23:0...",
+        "stream: CSV file: kerala_2023.csv columns: ['State', 'District', 'Date', 'Year', 'Month', 'Avg_rainfall', 'Agency_name']",
+        "display_data: State District Date Year Month Avg_rainfall Agency_name 0 Kerala Idukki 2023-04-14 2023 4 0.000000 IMD GRID MODEL 1 Kerala Idukki 2023-04-15 2023 4 0.000000 IMD GRID MODEL 2 Kerala Idukki 2023-04-16 2023 4 0.029543 IMD GRID MODEL 3 Kerala Idukki 2023-04-29 2023 4 6.988236 IMD GRID MODEL 4 Kerala Idukki 2023-05-04 2023 5 2.103695 IMD GRID MODEL",
+        "stream: Raw preview: Kerala_2018.csv 'State,District,Date,Year,Month,Avg_rainfall,Agency_name\\n' 'Kerala,Kottayam,2018-05-01,2018,05,0.018581942,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-03,2018,05,1.03344418,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-06,2018,05,1.116617332,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-14,2018,05,12.77414694,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-15,2018,05,8.404270152,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-25,2018,05,5.29245404,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-27,2018,05,3.396028497,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-29,2018,05,1.630259636,IMD GRID MODEL\\n' 'Kerala,Kottayam,2018-05-31,2018,05,1.506279942,IMD GRID MODEL\\n'",
+        "stream: Loaded hydro features: Kerala_2018.csv (1, 13) Loaded hydro features: Kerala_2019.csv (1, 13) Loaded hydro features: Kerala_2020.csv (1, 13) Loaded hydro features: Kerala_2021.csv (1, 13) Loaded hydro features: Kerala_2022.csv (1, 13) Hydro file has no date/year column and no year in filename, skipping: Kerala_Riverlevel.csv Hydro file has no rows for selected YEARS, skipping: kerala_2023.csv Hydro feature table: (5, 61) Aligned Kerala tabular dataset: (6295, 299) Saved: /content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_aligned_tabular_dataset.csv",
+        "display_data: state year chunk_id local_patch X_s1_pre_c0_mean X_s1_pre_c0_std \\ 0 Kerala 2018 0 0 0.0 0.0 1 Kerala 2018 0 1 0.0 0.0 2 Kerala 2018 0 2 0.0 0.0 3 Kerala 2018 0 3 0.0 0.0 4 Kerala 2018 0 4 0.0 0.0 X_s1_pre_c0_min X_s1_pre_c0_max X_s1_pre_c1_mean X_s1_pre_c1_std ... \\ 0 0.0 0.0 0.142857 0.0 ... 1 0.0 0.0 0.142857 0.0 ... 2 0.0 0.0 0.142857 0.0 ... 3 0.0 0.0 0.142857 0.0 ... 4 0.0 0.0 0.142857 0.0 ... hydro_kerala_2022_Year_min hydro_kerala_2022_Year_std \\ 0 0.0 0.0 1 0.0 0.0 2 0.0 0.0 3 0.0 0.0 4 0.0 0.0 hydro_kerala_2022_Month_mean hydro_kerala_2022_Month_max \\ 0 0.0 0.0 1 0.0 0.0 2 0.0 0.0 3 0.0 0.0 4 0.0 0.0 hydro_kerala_2022_Month_min hydro_kerala_2022_Month_std \\ 0 0.0 0.0 1 0.0 0.0 2 0.0 0.0 3 0.0 0.0 4 0.0 0.0 hydro_kerala_2022_Avg_rainfall_mean hydro_kerala_2022_Avg...",
+        "stream: (6295, 299) year 2018 977 2019 1180 2020 1330 2021 1350 2022 1458 Name: count, dtype: int64 is_flood 0 4018 1 2277 Name: count, dtype: int64",
+        "error: IndexError: list index out of range"
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Odisha_pipeline1_s1_s2_dem_preprocessing_colab.ipynb",
+      "size_bytes": 64279,
+      "cell_count": 22,
+      "code_cells": 10,
+      "markdown_cells": 12,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 0,
+      "error_outputs": [],
+      "executed_evidence": false,
+      "code_only_or_unexecuted": true,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2019-08-01",
+        "2019-09-20",
+        "2020",
+        "2020-08-05",
+        "2020-09-15",
+        "2021",
+        "2021-08-01",
+        "2021-09-20",
+        "2022",
+        "2022-08-01",
+        "2022-09-20",
+        "2023",
+        "2023-07-25",
+        "2023-09-10"
+      ],
+      "referenced_paths": [
+        "/content/drive/MyDrive/PRJ3_Data/ODISHA_PRJ3/",
+        "masks from Sentinel-1 pre/flood change. If you already have validated masks, replace this cell with loading those masks into the same output filename pattern",
+        "masks look poor, adjust thresholds or replace quick masks with validated masks",
+        "data_*.csv",
+        "/content/drive/MyDrive/.../Odisha_Pipeline1_Model_Ready/<year>/patches/",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "data = np.ma.filled(arr, 0).astype(np.float32, copy=False",
+        "data) & (np.abs(data) > 1e-6), axis=0",
+        "outputs already written to Drive",
+        "data = np.empty((target_profile[",
+        "data",
+        "data = np.nan_to_num(dem_data, nan=0.0",
+        "data = np.clip(dem_data, 0, 2700) / 2700",
+        "data.astype(np.float32",
+        "features without holding the full 10-channel scene in RAM",
+        "data=src.nodata",
+        "data=0.0",
+        "data for",
+        "data, skipping",
+        "data_{chunk_id}.csv",
+        "masks exist and are non-empty, or lower MIN_FLOOD_FRACTION / KEEP_EVERY_N_EMPTY",
+        "outputs saved to",
+        "data files"
+      ],
+      "output_evidence": [],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python",
+          "version": "3.12.6"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Odisha_pipeline1_siamese_unet_resume_full_colab.ipynb",
+      "size_bytes": 68119,
+      "cell_count": 29,
+      "code_cells": 20,
+      "markdown_cells": 9,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 0,
+      "error_outputs": [],
+      "executed_evidence": false,
+      "code_only_or_unexecuted": true,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "referenced_paths": [
+        "dataset cells in the same notebook",
+        "checkpoints` and continues from the next epoch recorded in `unet_training_log.csv`. Existing prediction chunks and feature chunks are reused/skipped by the later cells",
+        "data loader",
+        "datasets use `.repeat()` with fixed `steps_per_epoch`/`validation_steps`, so Keras always has data at every epoch boundary without retaining chunks in RAM",
+        "features plus absolute pre/flood feature differences, which makes the model focus on flood-related change while still using S2 and DEM context",
+        "features, and the final tabular dataset",
+        "masks and patch-level labels",
+        "dataset",
+        "features",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_Model_Ready",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints/backup_and_restore",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/unet_predictions",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/features",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/valid_chunk_manifest.csv",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/skipped_chunk_manifest.csv",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/unet_training_log.csv",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints/odisha_siamese_unet_best.keras",
+        "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/odisha_siamese_unet_last.keras",
+        "s:\\n",
+        "d:\\n",
+        "/content/drive/MyDrive/Odisha_Pipeline1_Model_Ready",
+        "/content/drive/MyDrive/Prj_3_Data/Odisha_Pipeline1_Model_Ready",
+        "data_paths = [",
+        "data_paths.extend(sample_missing[:3",
+        "data_paths",
+        "dataset(manifest_df, batch_size=4, shuffle=True, seed=42, cache_size=0, preload=True, repeat=True",
+        "data.Dataset.from_generator(",
+        "data.Options(",
+        "dataset(train_manifest, batch_size=BATCH_SIZE, shuffle=True, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(val_manifest, batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=CHUNK_CACHE_SIZE, preload=CHUNK_PRELOAD",
+        "dataset(train_manifest.head(1), batch_size=BATCH_SIZE, shuffle=False, seed=SEED, cache_size=0, preload=False, repeat=False",
+        "models.load_model(str(model_path), custom_objects=UNET_CUSTOM_OBJECTS, safe_mode=False",
+        "data=val_seq",
+        "features are intentionally not included",
+        "data_{chunk_id}.csv",
+        "features_{int(row[",
+        "features = pd.concat(feature_parts, ignore_index=True",
+        "features.to_csv(OUTPUT_ROOT /",
+        "features.csv",
+        "features.shape",
+        "features.head(",
+        "data is stored as multiple yearly CSV files, for example",
+        "dataset will still be created with image/U-Net features only",
+        "features(paths",
+        "features = load_hydro_features(HYDRO_CSVS",
+        "features.merge(hydro_features, on=",
+        "dataset.csv",
+        "features(paths, prefix",
+        "features = load_hydro_year_features(RAINFALL_CSVS",
+        "features = load_hydro_year_features(RIVER_LEVEL_CSVS",
+        "features = rain_features.merge(river_features, on="
+      ],
+      "output_evidence": [],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Pipeline1_pooled_tabular_models_colab.ipynb",
+      "size_bytes": 32360,
+      "cell_count": 11,
+      "code_cells": 6,
+      "markdown_cells": 5,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 0,
+      "error_outputs": [],
+      "executed_evidence": false,
+      "code_only_or_unexecuted": true,
+      "topics": [
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata"
+      ],
+      "dates_and_years": [
+        "2023"
+      ],
+      "referenced_paths": [
+        "data, patch features, or U-Net outputs. The pooled Random Forest and XGBoost models retain the project held-out-year validation strategy",
+        "datasets and prepare the held-out-year split",
+        "models",
+        "models are reused when the feature signature is unchanged. Reruns always regenerate validation metrics, reports, prediction outputs, and plots from the saved models",
+        "outputs from Section 2, but removes only `pred_flood_fraction` from its feature matrix. Its results are isolated from the original experiment",
+        "outputs. Only the split changes: all Assam and Kerala rows are training data, while every Odisha row is reserved exclusively for validation",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "dataset(state",
+        "dataset.csv",
+        "dataset",
+        "datasets do not share required fields: {sorted(required - shared",
+        "features remain after removing labels and identifiers",
+        "features",
+        "models = RF_PATH.exists() and XGB_PATH.exists() and SIGNATURE_PATH.exists() and pd.read_csv(SIGNATURE_PATH).equals(signature",
+        "features=",
+        "data.csv",
+        "models = (ablation_rf_path.exists() and ablation_xgb_path.exists() and",
+        "models = (cross_state_rf_path.exists() and cross_state_xgb_path.exists() and"
+      ],
+      "output_evidence": [],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\Pipeline2_GNN_GRU_training_colab(1).ipynb",
+      "size_bytes": 2091262,
+      "cell_count": 26,
+      "code_cells": 15,
+      "markdown_cells": 11,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 42,
+      "error_outputs": [],
+      "executed_evidence": true,
+      "code_only_or_unexecuted": false,
+      "topics": [
+        "sentinel_1_sar",
+        "sentinel_2_optical",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata",
+        "graph_gru"
+      ],
+      "dates_and_years": [
+        "2023"
+      ],
+      "referenced_paths": [
+        "datasets for Assam, Kerala, and Odisha. Each state graph is offset and combined into one disconnected graph, so no spatial edge is created between states",
+        "outputs. It uses rainfall/river sequences in the GRU, combines the resulting temporal context with node features, and applies graph message passing to predict node-level flood probability. Training uses a 2023 held-out validation split when available",
+        "dataset_preprocessing_colab.ipynb`. Change only `DRIVE_ROOT` if the project data is stored elsewhere",
+        "features. No edge is added between states",
+        "outputs",
+        "checkpoints/best_checkpoint.pt",
+        "checkpoints/last_checkpoint.pt",
+        "features, graph construction, GRU sequences, GNNGRU architecture, and hyperparameters. It creates separate state subgraphs so Odisha tensors are never passed to the training step. Outputs are saved under `cross_state_assam_kerala_train_odisha_test/`",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_Data",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "checkpoints",
+        "dataset(state",
+        "features.npy",
+        "data.csv",
+        "features = np.load(directory /",
+        "data = pd.read_csv(directory /",
+        "data) != features.shape[0",
+        "data rows do not match node features",
+        "features.shape[0] != len(target_binary) or features.shape[0] != len(node_sequence_index",
+        "features",
+        "features, dtype=np.float32",
+        "data",
+        "datasets = [load_graph_dataset(state) for state in STATES",
+        "datasets[0][",
+        "datasets",
+        "data_parts = [], [], [], [",
+        "data = item[",
+        "data[",
+        "data_parts.append(metadata",
+        "data = pd.concat(metadata_parts, ignore_index=True",
+        "data), dtype=np.int64",
+        "data.assign(split=np.where(train_mask",
+        "features used by the GNN",
+        "features, out_features",
+        "features, edge_index, sequences, node_sequence_index",
+        "features, temporal_context], dim=1",
+        "dataset or split",
+        "masks = {state: metadata[",
+        "masks.items() if mask.any(",
+        "data.columns",
+        "data[id_columns].copy(",
+        "data.iloc[nodes].copy().reset_index(drop=True",
+        "data, y_true, probabilities, predictions, output_dir",
+        "data columns: {sorted(missing",
+        "data[[",
+        "data): raise ValueError(f",
+        "data length mismatch",
+        "data = metadata.loc[val_mask].reset_index(drop=True",
+        "data, target_binary[val_mask], probability[val_mask], prediction[val_mask], PLOT_DIR",
+        "data, y_true, flood_fractions, probabilities, predictions, output_dir",
+        "data, target_binary[val_mask], target_fraction[val_mask], probability[val_mask], prediction[val_mask], PLOT_DIR"
+      ],
+      "output_evidence": [
+        "stream: Mounted at /content/drive Device: cuda",
+        "stream: Graph root: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_Graph_Datasets Output root: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs States: ['Assam', 'Kerala', 'Odisha']",
+        "stream: Combined nodes: 46464 Combined edges: 281782 Node feature dimension: 172 Hydrological sequences: (15, 30, 4)",
+        "display_data: state start end nodes edges 0 Assam 0 15838 15838 88226 1 Kerala 15838 21156 5318 26150 2 Odisha 21156 46464 25308 167406",
+        "display_data: split nodes flood_rate strategy 0 train 38161 0.757527 held_out_years_[2023] 1 validation 8303 0.778032 held_out_years_[2023]",
+        "stream: Node feature-name source: positional names; current .npy contract has no feature-name metadata Number of GNN node features: 172 Node feature source groups: - Sentinel-1 pre-flood patch summaries - Sentinel-1 flood/post-event patch summaries - Sentinel-1 flood-minus-pre change summaries - DEM patch summaries - Sentinel-2 pre-flood patch summaries (when available) - Sentinel-2 flood/post-event patch summaries (when available) - Sentinel-2 flood-minus-pre change summaries (when available) All node features used by the GNN: 0000: node_feature_0000 0001: node_feature_0001 0002: node_feature_0002 0003: node_feature_0003 0004: node_feature_0004 0005: node_feature_0005 0006: node_feature_0006 0007: node_feature_0007 0008: node_feature_0008 0009: node_feature_0009 0010: node_feature_0010...",
+        "stream: GNNGRU( (gru): GRU(4, 32, batch_first=True) (input): Linear(in_features=204, out_features=64, bias=True) (graph_layers): ModuleList( (0): MeanGraphLayer( (self_linear): Linear(in_features=64, out_features=64, bias=True) (neighbor_linear): Linear(in_features=64, out_features=64, bias=True) ) ) (output): Linear(in_features=64, out_features=1, bias=True) (dropout): Dropout(p=0.2, inplace=False) ) Parameters: 25153",
+        "stream: Starting a new training run. Epoch 001 | train 0.35230 | val 0.31104 | lr 1.00e-03 Epoch 002 | train 0.32050 | val 0.28476 | lr 1.00e-03 Epoch 003 | train 0.29307 | val 0.26029 | lr 1.00e-03 Epoch 004 | train 0.26751 | val 0.23724 | lr 1.00e-03 Epoch 005 | train 0.24281 | val 0.21467 | lr 1.00e-03 Epoch 006 | train 0.21864 | val 0.21467 | lr 1.00e-03 Epoch 007 | train 0.21881 | val 0.21467 | lr 1.00e-03 Epoch 008 | train 0.21847 | val 0.21467 | lr 1.00e-03 Epoch 009 | train 0.21888 | val 0.19528 | lr 1.00e-03 Epoch 010 | train 0.19760 | val 0.17625 | lr 1.00e-03 Epoch 011 | train 0.17630 | val 0.15795 | lr 1.00e-03 Epoch 012 | train 0.15575 | val 0.14153 | lr 1.00e-03 Epoch 013 | train 0.13736 | val 0.12764 | lr 1.00e-03 Epoch 014 | train 0.12094 | val 0.11631 | lr 1.00e-03 Epoc...",
+        "display_data: <Figure size 800x400 with 1 Axes>",
+        "display_data: <Figure size 500x400 with 2 Axes>",
+        "display_data: split nodes flood_rate accuracy precision recall \\ 0 train 38161 0.757527 0.999869 1.0 0.999827 1 validation 8303 0.778032 0.999398 1.0 0.999226 2 validation_assam 3198 0.694497 1.000000 1.0 1.000000 3 validation_odisha 5105 0.830362 0.999021 1.0 0.998820 f1 roc_auc average_precision 0 0.999914 1.0 1.0 1 0.999613 1.0 1.0 2 1.000000 1.0 1.0 3 0.999410 1.0 1.0",
+        "stream: Predictions: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/reports/node_predictions.csv Reports: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/reports",
+        "stream: Cross-state split summary; Odisha is excluded from training tensors and loss:",
+        "display_data: split states years nodes edges \\ 0 train Assam,Kerala 2019,2020,2021,2022,2023 21156 114376 1 validation_test Odisha 2019,2020,2021,2022,2023 25308 167406 non_flood_nodes flood_nodes flood_rate feature_dim sequence_count 0 6760 14396 0.680469 172 9 1 4336 20972 0.828671 172 5",
+        "stream: Training states/years: ['Assam', 'Kerala'] [np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023)] Validation/test states/years: ['Odisha'] [np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023)] Odisha nodes in training tensors: 0 Graph edges train/test: 114376 167406",
+        "stream: Starting a new cross-state experiment. Epoch 001 | Assam+Kerala train 0.45295 | Odisha validation 0.37163 | lr 1.00e-03 Epoch 002 | Assam+Kerala train 0.41510 | Odisha validation 0.35044 | lr 1.00e-03 Epoch 003 | Assam+Kerala train 0.38767 | Odisha validation 0.33077 | lr 1.00e-03 Epoch 004 | Assam+Kerala train 0.36203 | Odisha validation 0.31002 | lr 1.00e-03 Epoch 005 | Assam+Kerala train 0.33584 | Odisha validation 0.28938 | lr 1.00e-03 Epoch 006 | Assam+Kerala train 0.30963 | Odisha validation 0.26913 | lr 1.00e-03 Epoch 007 | Assam+Kerala train 0.28190 | Odisha validation 0.24911 | lr 1.00e-03 Epoch 008 | Assam+Kerala train 0.25400 | Odisha validation 0.22945 | lr 1.00e-03 Epoch 009 | Assam+Kerala train 0.22730 | Odisha validation 0.21069 | lr 1.00e-03 Epoch 010 | Assam+Ker...",
+        "display_data: global_node_id state year grid_row grid_col node_id local_node_id \\ 0 21156 Odisha 2019 0 512 0 0 1 21157 Odisha 2019 0 1152 1 1 2 21158 Odisha 2019 0 1792 2 2 3 21159 Odisha 2019 0 2432 3 3 4 21160 Odisha 2019 0 3072 4 4 5 21161 Odisha 2019 0 3712 5 5 6 21162 Odisha 2019 0 4352 6 6 7 21163 Odisha 2019 0 4992 7 7 8 21164 Odisha 2019 0 5632 8 8 9 21165 Odisha 2019 0 5760 9 9 10 21166 Odisha 2019 0 6528 10 10 11 21167 Odisha 2019 0 7168 11 11 12 21168 Odisha 2019 0 7808 12 12 13 21169 Odisha 2019 0 8448 13 13 14 21170 Odisha 2019 0 9088 14 14 15 21171 Odisha 2019 0 9728 15 15 16 21172 Odisha 2019 0 10240 16 16 17 21173 Odisha 2019 0 10368 17 17 18 21174 Odisha 2019 0 10624 18 18 19 21175 Odisha 2019 0 11264 19 19 20 21176 Odisha 2019 0 11904 20 20 21 21177 Odisha 2019 0 1254...",
+        "display_data: <Figure size 500x400 with 2 Axes>",
+        "display_data: <Figure size 1100x400 with 2 Axes>",
+        "display_data: <Figure size 1100x400 with 2 Axes>",
+        "display_data: split states nodes flood_rate accuracy precision \\ 0 train Assam,Kerala 21156 0.680469 0.999953 1.0 1 validation_test Odisha 25308 0.828671 0.997037 1.0 recall f1 roc_auc average_precision 0 0.999931 0.999965 1.0 1.0 1 0.996424 0.998209 1.0 1.0",
+        "stream: Cross-state reports: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/reports Cross-state plots: /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/plots",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "stream: temporal_split: saved 2 spatial validation figure(s) to /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/plots/spatial_validation",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "display_data: <Figure size 2200x500 with 8 Axes>",
+        "stream: cross_state: saved 5 spatial validation figure(s) to /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/plots/spatial_validation",
+        "display_data: experiment state year patches \\ 0 temporal_split Assam 2023 3198 1 temporal_split Odisha 2023 5105 2 cross_state Odisha 2019 5049 3 cross_state Odisha 2020 5011 4 cross_state Odisha 2021 5051 5 cross_state Odisha 2022 5092 6 cross_state Odisha 2023 5105 figure 0 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 1 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 2 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 3 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 4 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 5 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 6 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN...",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "stream: temporal_split: saved 2 spatial validation figure(s) to /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/plots/spatial_validation",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "display_data: <Figure size 2700x500 with 10 Axes>",
+        "stream: cross_state: saved 5 spatial validation figure(s) to /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/plots/spatial_validation",
+        "display_data: experiment state year patches \\ 0 temporal_split Assam 2023 3198 1 temporal_split Odisha 2023 5105 2 cross_state Odisha 2019 5049 3 cross_state Odisha 2020 5011 4 cross_state Odisha 2021 5051 5 cross_state Odisha 2022 5092 6 cross_state Odisha 2023 5105 figure 0 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 1 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 2 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 3 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 4 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 5 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN... 6 /content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN..."
+      ],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python"
+        }
+      }
+    },
+    {
+      "path": "notebooks\\pipeline2_graph_dataset_preprocessing_colab.ipynb",
+      "size_bytes": 30727,
+      "cell_count": 20,
+      "code_cells": 9,
+      "markdown_cells": 11,
+      "execution_counted_cells": 0,
+      "execution_count_max": null,
+      "output_count": 0,
+      "error_outputs": [],
+      "executed_evidence": false,
+      "code_only_or_unexecuted": true,
+      "topics": [
+        "sentinel_1_sar",
+        "dem",
+        "patches_128",
+        "siamese_unet",
+        "flood_masks",
+        "temporal_metadata",
+        "graph_gru"
+      ],
+      "dates_and_years": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ],
+      "referenced_paths": [
+        "dataset",
+        "data",
+        "features",
+        "dataset folder",
+        "features.npy          # N x F node feature matrix",
+        "data.csv          # state/year/grid row/col/node ids",
+        "dataset contract",
+        "/content/drive",
+        "/content/drive/MyDrive/PRJ3_Data",
+        "/content/drive/MyDrive/Prj_3_Data",
+        "/content/drive/MyDrive/PRJ3_DATA",
+        "/content/drive/MyDrive/Prj3_Data",
+        "data_*.csv",
+        "data acquisition time",
+        "data(meta_df, neighbor_radius=NEIGHBOR_RADIUS",
+        "data must include year/grid_row/grid_col or year/row/col. Found: {list(meta_df.columns",
+        "data may contain pixel coordinates (for example 0, 128, 256",
+        "features = np.concatenate(parts, axis=1).astype(np.float32",
+        "features.shape[1",
+        "features, y_fraction, y_binary, meta",
+        "features.npy",
+        "data.csv"
+      ],
+      "output_evidence": [],
+      "notebook_metadata": {
+        "kernelspec": {
+          "display_name": "Python 3",
+          "language": "python",
+          "name": "python3"
+        },
+        "language_info": {
+          "name": "python",
+          "version": "3.x"
+        }
+      }
+    }
+  ],
+  "local_artifacts": {
+    "by_extension": {
+      ".csv": 126,
+      ".png": 39,
+      ".json": 40,
+      ".pt": 15
+    },
+    "selected_paths": [
+      {
+        "path": "data\\Assam_2019.csv",
+        "bytes": 703899
+      },
+      {
+        "path": "data\\Assam_2020.csv",
+        "bytes": 576229
+      },
+      {
+        "path": "data\\Assam_2021.csv",
+        "bytes": 581847
+      },
+      {
+        "path": "data\\Assam_2022.csv",
+        "bytes": 587092
+      },
+      {
+        "path": "data\\Assam_2023.csv",
+        "bytes": 588135
+      },
+      {
+        "path": "data\\Assam_Riverlevel.csv",
+        "bytes": 11016517
+      },
+      {
+        "path": "data\\Kerala_2018.csv",
+        "bytes": 307298
+      },
+      {
+        "path": "data\\Kerala_2019.csv",
+        "bytes": 309084
+      },
+      {
+        "path": "data\\Kerala_2020.csv",
+        "bytes": 300457
+      },
+      {
+        "path": "data\\Kerala_2021.csv",
+        "bytes": 313301
+      },
+      {
+        "path": "data\\Kerala_2022.csv",
+        "bytes": 311622
+      },
+      {
+        "path": "data\\kerala_2023.csv",
+        "bytes": 313335
+      },
+      {
+        "path": "data\\Kerala_Riverlevel.csv",
+        "bytes": 66396515
+      },
+      {
+        "path": "data\\Odisha_2019.csv",
+        "bytes": 637292
+      },
+      {
+        "path": "data\\Odisha_2020.csv",
+        "bytes": 578690
+      },
+      {
+        "path": "data\\Odisha_2021.csv",
+        "bytes": 584540
+      },
+      {
+        "path": "data\\Odisha_2022.csv",
+        "bytes": 583912
+      },
+      {
+        "path": "data\\Odisha_2023.csv",
+        "bytes": 587745
+      },
+      {
+        "path": "data\\Odisha_Riverlevel.csv",
+        "bytes": 41947770
+      },
+      {
+        "path": "outputs\\combined_flood_dataset.csv",
+        "bytes": 48596917
+      },
+      {
+        "path": "outputs\\eda\\assam_rainfall_timeline.png",
+        "bytes": 152307
+      },
+      {
+        "path": "outputs\\eda\\correlation_heatmap.png",
+        "bytes": 74063
+      },
+      {
+        "path": "outputs\\eda\\event_vs_nonevent_summary.csv",
+        "bytes": 637
+      },
+      {
+        "path": "outputs\\eda\\kerala_rainfall_timeline.png",
+        "bytes": 116991
+      },
+      {
+        "path": "outputs\\eda\\missing_values.csv",
+        "bytes": 867
+      },
+      {
+        "path": "outputs\\eda\\odisha_rainfall_timeline.png",
+        "bytes": 121985
+      },
+      {
+        "path": "outputs\\eda\\state_year_summary.csv",
+        "bytes": 1518
+      },
+      {
+        "path": "outputs\\eda\\uttar_pradesh_rainfall_timeline.png",
+        "bytes": 129685
+      },
+      {
+        "path": "outputs\\hydrology\\data_quality_report.json",
+        "bytes": 338023
+      },
+      {
+        "path": "outputs\\hydrology\\forecasting_dataset_config.json",
+        "bytes": 101269
+      },
+      {
+        "path": "outputs\\hydrology\\forecasting_sequences.csv",
+        "bytes": 54035354
+      },
+      {
+        "path": "outputs\\hydrology\\persistence_metrics.csv",
+        "bytes": 3704
+      },
+      {
+        "path": "outputs\\hydrology\\persistence_metrics.json",
+        "bytes": 18295
+      },
+      {
+        "path": "outputs\\hydrology\\persistence_predictions.csv",
+        "bytes": 62637876
+      },
+      {
+        "path": "outputs\\hydrology\\rainfall_combined.csv",
+        "bytes": 19796120
+      },
+      {
+        "path": "outputs\\hydrology\\river_daily_prepared.csv",
+        "bytes": 53110120
+      },
+      {
+        "path": "outputs\\models\\model_metrics.json",
+        "bytes": 2820
+      },
+      {
+        "path": "outputs\\models\\random_forest_feature_importance.csv",
+        "bytes": 2629
+      },
+      {
+        "path": "outputs\\models\\xgboost_feature_importance.csv",
+        "bytes": 1850
+      },
+      {
+        "path": "outputs\\models\\xgboost_rainfall_feature_importance.csv",
+        "bytes": 491
+      },
+      {
+        "path": "outputs\\satellite_documentation\\notebook_inventory.json",
+        "bytes": 133019
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\actual_vs_predicted.png",
+        "bytes": 383310
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\baseline_analysis_report.json",
+        "bytes": 7150
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\daywise_error_curves.png",
+        "bytes": 105204
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\daywise_metrics.csv",
+        "bytes": 4502
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\error_distributions.png",
+        "bytes": 52606
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\series_error_summary.csv",
+        "bytes": 30481
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\series_error_summary.png",
+        "bytes": 216237
+      },
+      {
+        "path": "outputs\\hydrology\\baseline_analysis\\target_error_summary.csv",
+        "bytes": 1611
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\gru_config.json",
+        "bytes": 551
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\gru_loss_history.csv",
+        "bytes": 1659
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\gru_metrics.csv",
+        "bytes": 2313
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\gru_metrics.json",
+        "bytes": 8999
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\gru_predictions.csv",
+        "bytes": 202806
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\rainfall_gru.pt",
+        "bytes": 21970
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\river_discharge_gru.pt",
+        "bytes": 22125
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\river_level_gru.pt",
+        "bytes": 22073
+      },
+      {
+        "path": "outputs\\hydrology\\gru_smoke\\scalers.json",
+        "bytes": 32983
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\analysis_manifest.json",
+        "bytes": 1779
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_dhansirighat_daily.csv",
+        "bytes": 69575
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_dhansirighat_raw.csv",
+        "bytes": 1850327
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_dhansirighat_raw_daily.png",
+        "bytes": 175730
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_fakirpara_tangni_daily.csv",
+        "bytes": 92769
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_fakirpara_tangni_raw.csv",
+        "bytes": 4175526
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh15_crossing_fakirpara_tangni_raw_daily.png",
+        "bytes": 147598
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh17_crossing_boko_daily.csv",
+        "bytes": 76140
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh17_crossing_boko_raw.csv",
+        "bytes": 2798242
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\assam_nh17_crossing_boko_raw_daily.png",
+        "bytes": 156176
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\candidate_change_points.csv",
+        "bytes": 7638
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\experiment_options_and_window_counts.csv",
+        "bytes": 1491
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_kidangara_daily.csv",
+        "bytes": 43355
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_kidangara_raw.csv",
+        "bytes": 1371794
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_kidangara_raw_daily.png",
+        "bytes": 218831
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_maniyar_dam_daily.csv",
+        "bytes": 56036
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_maniyar_dam_raw.csv",
+        "bytes": 2209184
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\kerala_maniyar_dam_raw_daily.png",
+        "bytes": 236391
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\split_distributions_and_windows.csv",
+        "bytes": 5053
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\station_metadata_and_units.csv",
+        "bytes": 1330
+      },
+      {
+        "path": "outputs\\hydrology\\river_regime_analysis\\station_summary.csv",
+        "bytes": 1546
+      },
+      {
+        "path": "outputs\\hydrology\\source_verification\\extreme_nearby_records.csv",
+        "bytes": 7997
+      },
+      {
+        "path": "outputs\\hydrology\\source_verification\\extreme_source_report.json",
+        "bytes": 15292
+      },
+      {
+        "path": "outputs\\hydrology\\source_verification\\extreme_source_traces.png",
+        "bytes": 139842
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_config.json",
+        "bytes": 551
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_loss_history.csv",
+        "bytes": 514
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_metrics.csv",
+        "bytes": 4580
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_metrics.json",
+        "bytes": 17365
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_persistence_aligned_predictions.csv",
+        "bytes": 67340744
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_predictions.csv",
+        "bytes": 56397707
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_representative_actual_predicted.csv",
+        "bytes": 187246
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_sensitivity_metrics.csv",
+        "bytes": 4581
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_series_metrics.csv",
+        "bytes": 92267
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_station_summary.csv",
+        "bytes": 10385
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_vs_persistence_metrics.csv",
+        "bytes": 9404
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\gru_vs_persistence_metrics.json",
+        "bytes": 32467
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\rainfall_gru.pt",
+        "bytes": 27474
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\river_discharge_gru.pt",
+        "bytes": 25965
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\river_level_gru.pt",
+        "bytes": 23737
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\full\\scalers.json",
+        "bytes": 32983
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_distribution_shift.csv",
+        "bytes": 3955
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_embedding_norms.csv",
+        "bytes": 302
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_horizon_diagnostics.csv",
+        "bytes": 2378
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_investigation.json",
+        "bytes": 11423
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_loss.csv",
+        "bytes": 195
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_station_diagnostics.csv",
+        "bytes": 4988
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\gru_analysis\\river_level_top_error_series.png",
+        "bytes": 377923
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_config.json",
+        "bytes": 550
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_loss_history.csv",
+        "bytes": 358
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_metrics.csv",
+        "bytes": 2357
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_metrics.json",
+        "bytes": 16947
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_persistence_aligned_predictions.csv",
+        "bytes": 932305
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_predictions.csv",
+        "bytes": 751550
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_sensitivity_metrics.csv",
+        "bytes": 2357
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_series_metrics.csv",
+        "bytes": 3672
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_vs_persistence_metrics.csv",
+        "bytes": 4761
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\gru_vs_persistence_metrics.json",
+        "bytes": 16312
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\rainfall_gru.pt",
+        "bytes": 21970
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\river_discharge_gru.pt",
+        "bytes": 22125
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\river_level_gru.pt",
+        "bytes": 22073
+      },
+      {
+        "path": "outputs\\hydrology\\gru\\runtime_estimate\\scalers.json",
+        "bytes": 32983
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\aligned_predictions.csv",
+        "bytes": 114021169
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\model_comparison.json",
+        "bytes": 55799
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\model_comparison_metrics.csv",
+        "bytes": 15924
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\model_comparison_series_metrics.csv",
+        "bytes": 42376
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\final_audit_report.json",
+        "bytes": 11766
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\key_set_audit.csv",
+        "bytes": 452
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\rainfall_actual_vs_predicted.png",
+        "bytes": 846346
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\rainfall_representative_actual_predicted.csv",
+        "bytes": 899987
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\river_discharge_actual_vs_predicted.png",
+        "bytes": 448584
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\river_discharge_representative_actual_predicted.csv",
+        "bytes": 3839808
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\river_level_actual_vs_predicted.png",
+        "bytes": 597672
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\river_level_representative_actual_predicted.csv",
+        "bytes": 552879
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\saved_metric_recalculation_audit.csv",
+        "bytes": 690
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\target_and_missingness_audit.csv",
+        "bytes": 1241
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\target_value_alignment_audit.csv",
+        "bytes": 305
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\units_audit.csv",
+        "bytes": 116
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\verified_metrics.csv",
+        "bytes": 15921
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\final_audit\\verified_series_metrics.csv",
+        "bytes": 299098
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\comparison\\visualizations\\daywise_model_comparison.png",
+        "bytes": 395695
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_config.json",
+        "bytes": 797
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_loss_history.csv",
+        "bytes": 206
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_metrics.csv",
+        "bytes": 925
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_metrics.json",
+        "bytes": 3828
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_model.pt",
+        "bytes": 23942
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_predictions.csv",
+        "bytes": 47079593
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_sensitivity_metrics.csv",
+        "bytes": 925
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_series_metrics.csv",
+        "bytes": 30562
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\scalers.json",
+        "bytes": 10506
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_config.json",
+        "bytes": 795
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_loss_history.csv",
+        "bytes": 152
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_metrics.csv",
+        "bytes": 909
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_metrics.json",
+        "bytes": 3801
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_model.pt",
+        "bytes": 20038
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_predictions.csv",
+        "bytes": 75813
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_sensitivity_metrics.csv",
+        "bytes": 909
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\mamba_series_metrics.csv",
+        "bytes": 845
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\scalers.json",
+        "bytes": 509
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\full\\visualizations\\loss_curves.png",
+        "bytes": 44745
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\odisha_discharge\\smoke\\visualizations\\loss_curves.png",
+        "bytes": 45297
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_config.json",
+        "bytes": 790
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_loss_history.csv",
+        "bytes": 189
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_metrics.csv",
+        "bytes": 2324
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_metrics.json",
+        "bytes": 8818
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_model.pt",
+        "bytes": 25542
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_predictions.csv",
+        "bytes": 11901897
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_sensitivity_metrics.csv",
+        "bytes": 2324
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\mamba_series_metrics.csv",
+        "bytes": 47318
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\scalers.json",
+        "bytes": 17555
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_config.json",
+        "bytes": 788
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_loss_history.csv",
+        "bytes": 140
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_metrics.csv",
+        "bytes": 829
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_metrics.json",
+        "bytes": 3712
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_model.pt",
+        "bytes": 19974
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_predictions.csv",
+        "bytes": 61604
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_sensitivity_metrics.csv",
+        "bytes": 829
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\mamba_series_metrics.csv",
+        "bytes": 671
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\scalers.json",
+        "bytes": 452
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\full\\visualizations\\loss_curves.png",
+        "bytes": 71336
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\rainfall\\smoke\\visualizations\\loss_curves.png",
+        "bytes": 44915
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_config.json",
+        "bytes": 793
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_loss_history.csv",
+        "bytes": 198
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_metrics.csv",
+        "bytes": 1617
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_metrics.json",
+        "bytes": 6511
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_model.pt",
+        "bytes": 21702
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_predictions.csv",
+        "bytes": 1417412
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_sensitivity_metrics.csv",
+        "bytes": 1623
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\mamba_series_metrics.csv",
+        "bytes": 14676
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\scalers.json",
+        "bytes": 4928
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\data_quality_flags.csv",
+        "bytes": 655
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_config.json",
+        "bytes": 791
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_loss_history.csv",
+        "bytes": 147
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_metrics.csv",
+        "bytes": 860
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_metrics.json",
+        "bytes": 3746
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_model.pt",
+        "bytes": 20102
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_predictions.csv",
+        "bytes": 80419
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_sensitivity_metrics.csv",
+        "bytes": 860
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\mamba_series_metrics.csv",
+        "bytes": 1720
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\scalers.json",
+        "bytes": 519
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\full\\visualizations\\loss_curves.png",
+        "bytes": 54124
+      },
+      {
+        "path": "outputs\\hydrology\\mamba\\river_level\\smoke\\visualizations\\loss_curves.png",
+        "bytes": 43464
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru\\daywise_metrics.png",
+        "bytes": 123767
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru\\loss_curves.png",
+        "bytes": 72454
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru\\representative_actual_vs_predicted.png",
+        "bytes": 793700
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru\\station_rmse_summary.png",
+        "bytes": 1527480
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru_smoke\\daywise_metrics.png",
+        "bytes": 107103
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\gru_smoke\\loss_curves.png",
+        "bytes": 83518
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\persistence\\actual_vs_predicted.png",
+        "bytes": 383310
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\persistence\\daywise_error_curves.png",
+        "bytes": 105204
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\persistence\\error_distributions.png",
+        "bytes": 52606
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\persistence\\series_error_summary.png",
+        "bytes": 216237
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\runtime_estimate_visualizations\\daywise_metrics.png",
+        "bytes": 115015
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\runtime_estimate_visualizations\\loss_curves.png",
+        "bytes": 75896
+      },
+      {
+        "path": "outputs\\hydrology\\visualizations\\source_verification\\extreme_source_traces.png",
+        "bytes": 139842
+      }
+    ]
+  }
+}

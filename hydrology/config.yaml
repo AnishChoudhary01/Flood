@@ -1,0 +1,30 @@
+paths:
+  input_dir: ../data
+  output_dir: ../outputs/hydrology
+  rainfall_glob: '*.csv'
+  river_glob: '*_Riverlevel.csv'
+
+forecasting:
+  input_window_days: 30
+  horizon_days: 7
+  minimum_input_completeness: 0.80
+  minimum_target_completeness: 1.00
+  minimum_training_windows: 30
+  minimum_validation_windows: 7
+  minimum_test_windows: 7
+  maximum_observation_staleness_days: 3
+  split_fractions:
+    train: 0.70
+    validation: 0.15
+    test: 0.15
+
+time:
+  source_timezone_assumption: Asia/Kolkata
+  aggregation_timezone: Asia/Kolkata
+
+data_rules:
+  rainfall_unit: unconfirmed
+  rainfall_duplicate_rule: retain_first_source_row_and_report_conflicts
+  river_duplicate_rule: retain_last_source_row_after_deterministic_source_sort_and_report_conflicts
+  long_gap_policy: keep_missing; do_not_interpolate
+  district_matching: documented_aliases_only; preserve_station_series

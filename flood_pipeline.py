@@ -16,8 +16,6 @@ import requests
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 OUTPUT_DIR = ROOT / "outputs"
-SOIL_CACHE = DATA_DIR / "soil_moisture_cache.csv"
-
 
 @dataclass(frozen=True)
 class FloodEvent:

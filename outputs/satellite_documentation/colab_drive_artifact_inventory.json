@@ -1,0 +1,1239 @@
+{
+  "access_status": "No Google Drive API, mount, or remote filesystem access was used; this is a notebook-provenance inventory only.",
+  "records": [
+    {
+      "notebook": "notebooks/Assam_pipeline1_s1_s2_dem_preprocessing_colab(1).ipynb",
+      "notebook_has_any_saved_execution_evidence": true,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_Data/ASSAM_PRJ3/",
+          "source_cells": [
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [
+            6
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [
+            6
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready",
+          "source_cells": [
+            6,
+            22
+          ],
+          "output_cells": [
+            6,
+            22
+          ],
+          "execution_counts": [
+            11
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2019_STACK",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2020_STACK",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2021_STACK",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2022_STACK",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1_ASSAM_2023_STACK",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2_ASSAM_2019",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2_ASSAM_2020",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2_ASSAM_2021",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2_ASSAM_2022",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2_ASSAM_2023",
+          "source_cells": [
+            8
+          ],
+          "output_cells": [
+            8
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1",
+          "source_cells": [
+            8,
+            13
+          ],
+          "output_cells": [
+            8,
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2",
+          "source_cells": [
+            8,
+            13
+          ],
+          "output_cells": [
+            8,
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S1...</td>",
+          "source_cells": [
+            8,
+            13
+          ],
+          "output_cells": [
+            8,
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/S2...</td>",
+          "source_cells": [
+            8,
+            13
+          ],
+          "output_cells": [
+            8,
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/targeted_resume_index_2022_2023.csv",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipelin",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipelin...</td>",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/patch_index.csv",
+          "source_cells": [
+            20
+          ],
+          "output_cells": [
+            20
+          ],
+          "execution_counts": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Assam_pipeline1_siamese_unet_tabular_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": false,
+      "drive_references": [
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/<year>/patches/",
+          "source_cells": [
+            0
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            1
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Assam_pipeline1_siamese_unet_tabular_withOutputs.ipynb",
+      "notebook_has_any_saved_execution_evidence": true,
+      "drive_references": [
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready/<year>/patches/",
+          "source_cells": [
+            0
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            1
+          ],
+          "output_cells": [
+            1
+          ],
+          "execution_counts": [
+            1
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": [
+            3
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": [
+            3
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_Model_Ready",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": [
+            3
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": [
+            3
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/checkpoints/assam_siamese_unet_best.keras",
+          "source_cells": [
+            12,
+            17,
+            18
+          ],
+          "output_cells": [
+            12,
+            17,
+            18
+          ],
+          "execution_counts": [
+            7
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/assam_siamese_unet_last.keras",
+          "source_cells": [
+            12
+          ],
+          "output_cells": [
+            12
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/assam_unet_patch_predictions.csv",
+          "source_cells": [
+            20
+          ],
+          "output_cells": [
+            20
+          ],
+          "execution_counts": [
+            8
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Rainfall.csv",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": [
+            10,
+            18
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/ASSAM_PRJ3/Assam_Riverlevel.csv",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": [
+            10,
+            18
+          ]
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Assam_Pipeline1_UNet_Tabular_Outputs/assam_aligned_tabular_dataset.csv",
+          "source_cells": [
+            26
+          ],
+          "output_cells": [
+            26
+          ],
+          "execution_counts": [
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Kerala_pipeline1_s1_s2_dem_preprocessing_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": true,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            4,
+            7
+          ],
+          "output_cells": [
+            4,
+            7
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_Data/KERELA_PRJ3/",
+          "source_cells": [
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [
+            6
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [
+            6
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [
+            6
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready",
+          "source_cells": [
+            6,
+            21
+          ],
+          "output_cells": [
+            6,
+            21
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2018_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2019_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2020_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2021_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2022_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S2_KERELA_2018_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S2_KERELA_2019_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S2_KERELA_2020_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S2_KERELA_2021_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S2_KERELA_2022_STACK",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S...</td>",
+          "source_cells": [
+            9
+          ],
+          "output_cells": [
+            9
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3/S1_KERELA_2020_STACK/August_19_to_September_08.tif",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready/array_index.csv",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready/patch_index.csv",
+          "source_cells": [
+            19
+          ],
+          "output_cells": [
+            19
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/.../Kerala_Pipeline1_Model_Ready/<year>/patches/",
+          "source_cells": [
+            22
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Kerala_pipeline1_siamese_unet_tabular_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": true,
+      "drive_references": [
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready/<year>/patches/",
+          "source_cells": [
+            0
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            1
+          ],
+          "output_cells": [
+            1
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_Model_Ready",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [
+            3
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/checkpoints/kerala_siamese_unet_best.keras",
+          "source_cells": [
+            12,
+            14,
+            15
+          ],
+          "output_cells": [
+            12,
+            14,
+            15
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_siamese_unet_last.keras",
+          "source_cells": [
+            12
+          ],
+          "output_cells": [
+            12
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_unet_patch_predictions.csv",
+          "source_cells": [
+            18
+          ],
+          "output_cells": [
+            18
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/KERELA_PRJ3",
+          "source_cells": [
+            21
+          ],
+          "output_cells": [
+            21
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Kerala_Pipeline1_UNet_Tabular_Outputs/kerala_aligned_tabular_dataset.csv",
+          "source_cells": [
+            24,
+            25
+          ],
+          "output_cells": [
+            24,
+            25
+          ],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Odisha_pipeline1_s1_s2_dem_preprocessing_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": false,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_Data/ODISHA_PRJ3/",
+          "source_cells": [
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/.../Odisha_Pipeline1_Model_Ready/<year>/patches/",
+          "source_cells": [
+            21
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Odisha_pipeline1_siamese_unet_resume_full_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": false,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            1
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_Model_Ready",
+          "source_cells": [
+            3,
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints/backup_and_restore",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/unet_predictions",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/features",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/valid_chunk_manifest.csv",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/skipped_chunk_manifest.csv",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/unet_training_log.csv",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/checkpoints/odisha_siamese_unet_best.keras",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Odisha_Pipeline1_UNet_Tabular_Outputs/odisha_siamese_unet_last.keras",
+          "source_cells": [
+            3
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Odisha_Pipeline1_Model_Ready",
+          "source_cells": [
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data/Odisha_Pipeline1_Model_Ready",
+          "source_cells": [
+            5
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Pipeline1_pooled_tabular_models_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": false,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            1
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            2
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            2
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/Pipeline2_GNN_GRU_training_colab(1).ipynb",
+      "notebook_has_any_saved_execution_evidence": true,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            2
+          ],
+          "output_cells": [
+            2
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_Data",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_Graph_Datasets",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [
+            4
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/checkpoints/best_checkpoint.pt",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/checkpoints/last_checkpoint.pt",
+          "source_cells": [
+            13
+          ],
+          "output_cells": [
+            13
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/reports/node_predictions.csv",
+          "source_cells": [
+            15
+          ],
+          "output_cells": [
+            15
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/reports",
+          "source_cells": [
+            15
+          ],
+          "output_cells": [
+            15
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/checkpoints/best_checkpoint.pt",
+          "source_cells": [
+            19
+          ],
+          "output_cells": [
+            19
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/checkpoints/last_checkpoint.pt",
+          "source_cells": [
+            19
+          ],
+          "output_cells": [
+            19
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/reports",
+          "source_cells": [
+            21
+          ],
+          "output_cells": [
+            21
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/plots",
+          "source_cells": [
+            21
+          ],
+          "output_cells": [
+            21
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/plots/spatial_validation",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN_GRU_Outputs/cross_state_assam_kerala_train_odisha_test/plots/spatial_validation",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA/Pipeline2_GNN...</td>",
+          "source_cells": [
+            23,
+            24
+          ],
+          "output_cells": [
+            23,
+            24
+          ],
+          "execution_counts": []
+        }
+      ]
+    },
+    {
+      "notebook": "notebooks/pipeline2_graph_dataset_preprocessing_colab.ipynb",
+      "notebook_has_any_saved_execution_evidence": false,
+      "drive_references": [
+        {
+          "path": "/content/drive",
+          "source_cells": [
+            4
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_Data",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj_3_Data",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/PRJ3_DATA",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        },
+        {
+          "path": "/content/drive/MyDrive/Prj3_Data",
+          "source_cells": [
+            6
+          ],
+          "output_cells": [],
+          "execution_counts": []
+        }
+      ]
+    }
+  ],
+  "interpretation": {
+    "execution_supported": "A path with output_cells is supported by saved notebook output showing that cell ran or emitted output; this still does not prove current remote persistence.",
+    "referenced_only": "A path with source_cells but no output_cells is only a code/markdown reference.",
+    "recovery_required": "Remote artifacts must be recovered or mounted by the user before content-level verification, checksums, shapes, and exact checkpoint loading can be performed."
+  }
+}
