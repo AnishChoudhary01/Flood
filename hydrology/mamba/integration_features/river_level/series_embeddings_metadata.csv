@@ -1,0 +1,21 @@
+series_index,sequence_type,state_normalized,series_id,measurement_type
+0,river_level,Assam,ASSAM::NH15 CROSSING DHANSIRIGHAT,river_level
+1,river_level,Assam,ASSAM::NH15 CROSSING FAKIRPARA TANGNI,river_level
+2,river_level,Assam,ASSAM::NH17 CROSSING BOKO,river_level
+3,river_level,Kerala,KERALA::ANGADIMOGAR,river_level
+4,river_level,Kerala,KERALA::CHITATHUPARA,river_level
+5,river_level,Kerala,KERALA::ERAPUZHA,river_level
+6,river_level,Kerala,KERALA::KADIYANGAD,river_level
+7,river_level,Kerala,KERALA::KAINAKARI,river_level
+8,river_level,Kerala,KERALA::KAVALAM,river_level
+9,river_level,Kerala,KERALA::KIDANGARA,river_level
+10,river_level,Kerala,KERALA::MALAYATTOOR KODANAD BRIDGE,river_level
+11,river_level,Kerala,KERALA::MANIYAR DAM,river_level
+12,river_level,Kerala,KERALA::PALA,river_level
+13,river_level,Kerala,KERALA::PANAVALLY,river_level
+14,river_level,Kerala,KERALA::PUNNAMADA,river_level
+15,river_level,Kerala,KERALA::RAMAMANGALAM BRIDGE,river_level
+16,river_level,Kerala,KERALA::THANNEERMUKKOM PUBLIC JETTY,river_level
+17,river_level,Kerala,KERALA::THOTTAPPALLY,river_level
+18,river_level,Kerala,KERALA::TRINAYAKUDAM,river_level
+19,river_level,Kerala,KERALA::VELLUR,river_level

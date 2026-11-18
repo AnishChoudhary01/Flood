@@ -1,0 +1,23 @@
+{
+  "method": "validation_empirical_residual_intervals",
+  "tasks": {
+    "rainfall": {
+      "task": "rainfall",
+      "validation_rows": 79443,
+      "test_rows": 82166,
+      "interval_metric_rows": 35
+    },
+    "river_level": {
+      "task": "river_level",
+      "validation_rows": 6923,
+      "test_rows": 8330,
+      "interval_metric_rows": 28
+    },
+    "odisha_discharge": {
+      "task": "odisha_discharge",
+      "validation_rows": 268667,
+      "test_rows": 272454,
+      "interval_metric_rows": 14
+    }
+  }
+}

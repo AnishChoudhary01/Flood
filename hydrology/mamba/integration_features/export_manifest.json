@@ -1,0 +1,187 @@
+{
+  "tasks": {
+    "rainfall": {
+      "task": "rainfall",
+      "checkpoint": "C:\\Users\\anish\\Downloads\\Flood\\outputs\\hydrology\\mamba\\rainfall\\full\\mamba_model.pt",
+      "representation": "final SSM output at the last of 30 input timesteps, before the 7-day forecast head",
+      "feature_shape": [
+        89122,
+        32
+      ],
+      "series_embedding_shape": [
+        77,
+        8
+      ],
+      "origin_count": 89122,
+      "split_counts": {
+        "train": 66032,
+        "validation": 11349,
+        "test": 11741
+      },
+      "metadata_files": [
+        "origin_metadata.csv",
+        "forecast_metadata.csv",
+        "series_embeddings_metadata.csv"
+      ],
+      "feature_files": [
+        "hidden_representations.npy",
+        "series_embeddings.npy"
+      ],
+      "model_config": {
+        "model": "custom_selective_state_space_mamba",
+        "implementation": "input-dependent diagonal SSM recurrence with delta/B/C selection, gate, and skip connection",
+        "seed": 20261014,
+        "threads": 4,
+        "device": "cpu",
+        "torch_version": "2.9.0+cpu",
+        "task": "rainfall",
+        "smoke_test": false,
+        "epochs": 3,
+        "inner_size": 32,
+        "state_size": 16,
+        "embedding_size": 8,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "input_window_days": 30,
+        "horizon_days": 7,
+        "scaling": "per-series mean/std fitted only on observed values at or before training cutoff",
+        "missing_input_rule": "training mean placeholder with observed_mask=0; targets must be genuinely observed",
+        "test_origins": "restricted to exact persistence forecast origins",
+        "series_count": 77
+      },
+      "input_window_days": 30,
+      "horizon_days": 7,
+      "timestamp_note": "Daily dates preserved as date strings; source and aggregation timezone assumption is Asia/Kolkata.",
+      "unit_note": "Rainfall measurement_unit remains unconfirmed; river_level is m; river_discharge is m3/s.",
+      "validation": {
+        "finite_features": true,
+        "finite_embeddings": true,
+        "feature_metadata_rows_match": true,
+        "mapping_match": true,
+        "forecast_steps_per_origin": 7
+      }
+    },
+    "river_level": {
+      "task": "river_level",
+      "checkpoint": "C:\\Users\\anish\\Downloads\\Flood\\outputs\\hydrology\\mamba\\river_level\\full\\mamba_model.pt",
+      "representation": "final SSM output at the last of 30 input timesteps, before the 7-day forecast head",
+      "feature_shape": [
+        8224,
+        32
+      ],
+      "series_embedding_shape": [
+        20,
+        8
+      ],
+      "origin_count": 8224,
+      "split_counts": {
+        "train": 6044,
+        "validation": 989,
+        "test": 1191
+      },
+      "metadata_files": [
+        "origin_metadata.csv",
+        "forecast_metadata.csv",
+        "series_embeddings_metadata.csv"
+      ],
+      "feature_files": [
+        "hidden_representations.npy",
+        "series_embeddings.npy"
+      ],
+      "model_config": {
+        "model": "custom_selective_state_space_mamba",
+        "implementation": "input-dependent diagonal SSM recurrence with delta/B/C selection, gate, and skip connection",
+        "seed": 20261014,
+        "threads": 4,
+        "device": "cpu",
+        "torch_version": "2.9.0+cpu",
+        "task": "river_level",
+        "smoke_test": false,
+        "epochs": 3,
+        "inner_size": 32,
+        "state_size": 16,
+        "embedding_size": 8,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "input_window_days": 30,
+        "horizon_days": 7,
+        "scaling": "per-series mean/std fitted only on observed values at or before training cutoff",
+        "missing_input_rule": "training mean placeholder with observed_mask=0; targets must be genuinely observed",
+        "test_origins": "restricted to exact persistence forecast origins",
+        "series_count": 20
+      },
+      "input_window_days": 30,
+      "horizon_days": 7,
+      "timestamp_note": "Daily dates preserved as date strings; source and aggregation timezone assumption is Asia/Kolkata.",
+      "unit_note": "Rainfall measurement_unit remains unconfirmed; river_level is m; river_discharge is m3/s.",
+      "validation": {
+        "finite_features": true,
+        "finite_embeddings": true,
+        "feature_metadata_rows_match": true,
+        "mapping_match": true,
+        "forecast_steps_per_origin": 7
+      }
+    },
+    "river_discharge": {
+      "task": "river_discharge",
+      "checkpoint": "C:\\Users\\anish\\Downloads\\Flood\\outputs\\hydrology\\mamba\\odisha_discharge\\full\\mamba_model.pt",
+      "representation": "final SSM output at the last of 30 input timesteps, before the 7-day forecast head",
+      "feature_shape": [
+        259032,
+        32
+      ],
+      "series_embedding_shape": [
+        42,
+        8
+      ],
+      "origin_count": 259032,
+      "split_counts": {
+        "train": 181725,
+        "validation": 38381,
+        "test": 38926
+      },
+      "metadata_files": [
+        "origin_metadata.csv",
+        "forecast_metadata.csv",
+        "series_embeddings_metadata.csv"
+      ],
+      "feature_files": [
+        "hidden_representations.npy",
+        "series_embeddings.npy"
+      ],
+      "model_config": {
+        "model": "custom_selective_state_space_mamba",
+        "implementation": "input-dependent diagonal SSM recurrence with delta/B/C selection, gate, and skip connection",
+        "seed": 20261014,
+        "threads": 4,
+        "device": "cpu",
+        "torch_version": "2.9.0+cpu",
+        "task": "river_discharge",
+        "smoke_test": false,
+        "epochs": 3,
+        "inner_size": 32,
+        "state_size": 16,
+        "embedding_size": 8,
+        "batch_size": 256,
+        "learning_rate": 0.001,
+        "input_window_days": 30,
+        "horizon_days": 7,
+        "scaling": "per-series mean/std fitted only on observed values at or before training cutoff",
+        "missing_input_rule": "training mean placeholder with observed_mask=0; targets must be genuinely observed",
+        "test_origins": "restricted to exact persistence forecast origins",
+        "series_count": 42
+      },
+      "input_window_days": 30,
+      "horizon_days": 7,
+      "timestamp_note": "Daily dates preserved as date strings; source and aggregation timezone assumption is Asia/Kolkata.",
+      "unit_note": "Rainfall measurement_unit remains unconfirmed; river_level is m; river_discharge is m3/s.",
+      "validation": {
+        "finite_features": true,
+        "finite_embeddings": true,
+        "feature_metadata_rows_match": true,
+        "mapping_match": true,
+        "forecast_steps_per_origin": 7
+      }
+    }
+  }
+}

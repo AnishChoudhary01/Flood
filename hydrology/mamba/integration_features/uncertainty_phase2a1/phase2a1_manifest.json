@@ -1,0 +1,23 @@
+{
+  "tasks": {
+    "rainfall": {
+      "task": "rainfall",
+      "test_rows": 82166,
+      "fit_rows": 55314,
+      "calibration_rows": 24129
+    },
+    "river_level": {
+      "task": "river_level",
+      "test_rows": 8330,
+      "fit_rows": 4767,
+      "calibration_rows": 2156
+    },
+    "odisha_discharge": {
+      "task": "odisha_discharge",
+      "test_rows": 272454,
+      "fit_rows": 187943,
+      "calibration_rows": 80724
+    }
+  },
+  "baseline_preserved": true
+}
